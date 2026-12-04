@@ -431,3 +431,50 @@ dialog {
   color: #2457c5;
   margin-bottom: 2px;
 }
+
+/* outer box */
+.card:has(#ai-feedback) {
+  background-color: #f7f9fc;
+  border: 1px solid #d0d5dd;
+  border-top: 4px solid #2c3e50;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+/* heading */
+.card:has(#ai-feedback) h3 {
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d0d5dd;
+}
+
+/* intro sentence */
+#ai-feedback p:first-child {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+/* review points */
+#ai-feedback ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+#ai-feedback li {
+  background-color: white;
+  border: 1px solid #d0d5dd;
+  border-left: 4px solid #f2a900;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+}
+
+/* closing tip */
+#ai-feedback p:last-child {
+  margin-bottom: 0;
+  padding: 12px 16px;
+  background-color: #fdf0c8;
+  border-radius: 6px;
+  font-weight: bold;
+}
