@@ -314,3 +314,27 @@ dialog {
   min-height: 240px;
 }
 
+.score-ring {
+  width: 160px;
+  height: 160px;
+  flex-shrink: 0;
+}
+
+.score-inner {
+  width: 132px;
+  height: 132px;
+  line-height: 1.2;
+}
+
+
+#score-pct {
+  font-size: 30px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+#score-frac {
+  font-size: 18px;
+  color: #666666;
+  margin-top: 4px;
+}
