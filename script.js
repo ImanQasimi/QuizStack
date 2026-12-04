@@ -237,7 +237,7 @@ function updateChrome() {
   });
 
   $("#prev-btn").disabled = index === 0;
-  $("#next-btn").textContent = index === total - 1 ? "Submit quiz ✓" : "Next →";
+  $("#next-btn").textContent = index === total - 1 ? "Submit quiz" : "Next →";
 }
 
 async function onNext() {
