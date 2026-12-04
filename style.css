@@ -338,3 +338,96 @@ dialog {
   color: #666666;
   margin-top: 4px;
 }
+
+/* pill shape */
+.result-item .tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+/* Correct: green */
+.result-item.right .tag {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/* Incorrect: red */
+.result-item.wrong .tag {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Unanswered: grey */
+.result-item.skipped .tag {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+.result-item dl {
+  margin: 12px 0;
+}
+
+/* "Your answer" and "Correct answer" labels */
+.result-item dt {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+/* answer boxes */
+.result-item dd {
+  margin: 0 0 12px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #cccccc;
+  font-weight: bold;
+}
+
+/* user's answer: colour depends on the result */
+.result-item.right dd:nth-of-type(1) {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+.result-item.wrong dd:nth-of-type(1) {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+}
+
+.result-item.skipped dd:nth-of-type(1) {
+  background-color: #f1f2f3;
+  border-style: dashed;
+}
+
+/* correct answer: always green */
+.result-item dd:nth-of-type(2) {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+/* explanation */
+.result-item .why {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  background-color: #eef4ff;
+  border-left: 4px solid #2457c5;
+  border-radius: 4px;
+  color: #1b2433;
+}
+
+.result-item .why::before {
+  content: "Explanation";
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #2457c5;
+  margin-bottom: 2px;
+}
