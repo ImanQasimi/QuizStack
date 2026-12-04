@@ -1,117 +1,112 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quiz Stack</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="topbar">
-      <a href="#" class="brand" id="brand" aria-label="QuizStack home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="brand-name">Quiz<b>Stack</b></span>
-      </a>
-      <span class="topbar-note">Student view</span>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Stack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <div id="error-banner" class="banner" role="alert" hidden>
-      <span id="error-text">Something went wrong talking to the server.</span>
-      <button class="btn btn-small" id="error-retry" type="button">Retry</button>
-    </div>
+  <!-- Header -->
+  <header class="topbar">
+    <a href="#" class="brand" id="brand">QuizStack</a>
+    <span>Student view</span>
+  </header>
 
-    <main class="wrap">
-      <!-- HOME: choose a quiz -->
-      <section id="view-home" class="view">
-        <div class="hero">
-          <h1>Pick a quiz. <span>Get your score and feedback instantly.</span></h1>
-          <p>Answers are checked on the server, then you get a score plus personalized AI feedback on what to review.</p>
+  <!-- Error message -->
+  <div id="error-banner" class="banner" hidden>
+    <span id="error-text">Something went wrong talking to the server.</span>
+    <button class="btn" id="error-retry" type="button">Retry</button>
+  </div>
+
+  <main class="wrap">
+
+    <!-- Home page -->
+    <section id="view-home" class="view">
+      <h1>Quizzes</h1>
+      <p>After you submit, you'll see your score and what to review.</p>
+      <div id="quiz-grid"></div>
+    </section>
+
+    <!-- Quiz page -->
+    <section id="view-quiz" class="view" hidden>
+      <div class="quiz-head">
+        <div>
+          <p id="quiz-subject"></p>
+          <h2 id="quiz-title"></h2>
         </div>
-        <div id="quiz-grid" class="quiz-grid"></div>
-      </section>
+        <button class="btn btn-ghost" id="quit-btn" type="button">Exit quiz</button>
+      </div>
 
-      <!-- QUIZ: answer questions -->
-      <section id="view-quiz" class="view" hidden>
-        <div class="quiz-head">
-          <div>
-            <p class="eyebrow" id="quiz-subject"></p>
-            <h2 id="quiz-title"></h2>
-          </div>
-          <button class="btn btn-ghost" id="quit-btn" type="button">Exit quiz</button>
-        </div>
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+      <p id="progress-label"></p>
 
-        <div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
-        <p class="progress-label" id="progress-label"></p>
+      <div class="card question-card" id="question-card"></div>
 
-        <article class="card question-card" id="question-card" aria-live="polite"></article>
+      <div class="qnav" id="qnav"></div>
 
-        <nav class="qnav" id="qnav" aria-label="Question navigator"></nav>
+      <div class="actions">
+        <button class="btn btn-ghost" id="prev-btn" type="button">Previous</button>
+        <button class="btn" id="next-btn" type="button">Next</button>
+      </div>
+    </section>
 
-        <div class="actions">
-          <button class="btn btn-ghost" id="prev-btn" type="button">&larr; Previous</button>
-          <button class="btn" id="next-btn" type="button">Next &rarr;</button>
-        </div>
-      </section>
-
-      <!-- RESULTS -->
-      <section id="view-results" class="view" hidden>
-        <div class="results-top">
-          <div class="score-ring" id="score-ring">
-            <div class="score-inner">
-              <strong id="score-pct">0%</strong>
-              <span id="score-frac">0 / 0</span>
-            </div>
-          </div>
-          <div>
-            <p class="eyebrow">Results</p>
-            <h2 id="results-title"></h2>
-            <p id="results-summary" class="muted"></p>
-            <div class="actions left">
-              <button class="btn" id="retake-btn" type="button">Retake quiz</button>
-              <button class="btn btn-ghost" id="home-btn" type="button">All quizzes</button>
-            </div>
+    <!-- Results page -->
+    <section id="view-results" class="view" hidden>
+      <div class="results-top">
+        <div class="score-ring" id="score-ring">
+          <div class="score-inner">
+            <strong id="score-pct">0%</strong>
+            <span id="score-frac">0 / 0</span>
           </div>
         </div>
-
-        <article class="card ai-card">
-          <header>
-            <span class="chip">AI feedback</span>
-            <small class="muted">Generated by the server using the OpenAI API</small>
-          </header>
-          <div id="ai-feedback"></div>
-        </article>
-
-        <h3 class="section-title">Question breakdown</h3>
-        <div id="breakdown" class="breakdown"></div>
-      </section>
-    </main>
-
-    <!-- Confirm submit dialog (unanswered questions) -->
-    <dialog id="confirm-dialog">
-      <form method="dialog">
-        <h3>Submit with unanswered questions?</h3>
-        <p id="confirm-text"></p>
-        <div class="actions left">
-          <button class="btn btn-ghost" value="cancel">Keep answering</button>
-          <button class="btn" value="ok">Submit anyway</button>
+        <div>
+          <h2 id="results-title"></h2>
+          <p id="results-summary"></p>
+          <div class="actions left">
+            <button class="btn" id="retake-btn" type="button">Retake quiz</button>
+            <button class="btn btn-ghost" id="home-btn" type="button">All quizzes</button>
+          </div>
         </div>
-      </form>
-    </dialog>
+      </div>
 
-    <!-- Loading overlay -->
-    <div id="loading" class="loading" hidden>
-      <div class="spinner" aria-hidden="true"></div>
-      <p id="loading-text">Loading…</p>
-    </div>
+      <div class="card">
+        <h3>AI feedback</h3>
+        <div id="ai-feedback"></div>
+      </div>
 
-    <footer class="footer">
-      <span>ITEC 4020 · Team QuizStack</span>
-      <label class="toggle">
-        <input type="checkbox" id="sim-error" />
-        Mock: simulate server error
-      </label>
-    </footer>
+      <h3>Question breakdown</h3>
+      <div id="breakdown"></div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
-  </body>
+  <!-- Popup for unanswered questions -->
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <h3>Submit with unanswered questions?</h3>
+      <p id="confirm-text"></p>
+      <div class="actions">
+        <button class="btn btn-ghost" value="cancel">Keep answering</button>
+        <button class="btn" value="ok">Submit anyway</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Loading screen -->
+  <div id="loading" class="loading" hidden>
+    <p id="loading-text">Loading...</p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span>ITEC 4020 - Team QuizStack</span>
+    <label hidden>
+      <input type="checkbox" id="sim-error">
+      Mock: simulate server error
+    </label>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
