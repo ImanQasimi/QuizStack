@@ -484,3 +484,7 @@ dialog {
   min-height: 2.6em;  
   margin: 16px 0 8px;
 }
+
+.view{
+  margin-bottom: 20px;
+}
