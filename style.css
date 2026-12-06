@@ -1,21 +1,22 @@
 /* ========================================
-   QUIZSTACK - DARK THEME
+   QUIZSTACK - TECH THEME
 ======================================== */
 
 :root {
-  --primary: #f2b632;
-  --primary-dark: #d99b16;
-  --accent: #f2b632;
-  --background: #0b1120;
-  --surface: #141e30;
-  --surface-light: #1c2940;
-  --text: #f1f5f9;
-  --muted: #9aa9bd;
-  --border: #293750;
-  --success: #35c98b;
-  --danger: #f16b75;
-  --radius: 12px;
-  --shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  --primary: #22d3ee;
+  --primary-dark: #0891b2;
+  --accent: #22d3ee;
+  --background: #050a12;
+  --surface: #0c1522;
+  --surface-light: #132235;
+  --text: #e6f1ff;
+  --muted: #8ba3bd;
+  --border: #1e3a52;
+  --success: #34d399;
+  --danger: #fb7185;
+  --radius: 6px;
+  --shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  --code-font: Menlo, Monaco, Consolas, "Courier New", monospace;
 }
 
 * {
@@ -44,7 +45,7 @@ body {
 
 .topbar,
 .footer {
-  background-color: #101a2b;
+  background-color: #08111d;
   color: var(--text);
   padding: 18px 40px;
   display: flex;
@@ -85,7 +86,7 @@ footer {
 }
 
 h1, h2, h3 {
-  color: #f8fafc;
+  color: #f0f9ff;
   line-height: 1.3;
 }
 
@@ -99,7 +100,7 @@ h2 {
 }
 
 p {
-  color: #d0d9e6;
+  color: #c5d8ec;
 }
 
 /* ========================================
@@ -128,7 +129,7 @@ p {
 
 .quiz-card:hover {
   transform: translateY(-4px);
-  border-color: #52627d;
+  border-color: #22d3ee;
 }
 
 .quiz-card h3 {
@@ -162,7 +163,7 @@ p {
 
 .btn {
   background-color: var(--accent);
-  color: #151d2b;
+  color: #04121a;
   border: none;
   border-radius: 8px;
   padding: 12px 22px;
@@ -173,9 +174,9 @@ p {
 }
 
 .btn:hover {
-  background-color: #ffd166;
+  background-color: #67e8f9;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(242, 182, 50, 0.2);
+  box-shadow: 0 4px 12px rgba(34, 211, 238, 0.35);
 }
 
 .btn:disabled {
@@ -192,7 +193,7 @@ p {
 }
 
 .btn-ghost:hover {
-  background-color: #293a55;
+  background-color: #1b3049;
 }
 
 /* ========================================
@@ -236,7 +237,7 @@ p {
 /* Progress bar */
 
 .progress {
-  background-color: #293750;
+  background-color: #1e3a52;
   height: 11px;
   border: none;
   border-radius: 20px;
@@ -245,7 +246,7 @@ p {
 }
 
 .progress-bar {
-  background: linear-gradient(90deg, #d99b16, #ffd166);
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
   height: 11px;
   width: 0;
   border-radius: 20px;
@@ -267,7 +268,7 @@ p {
 }
 
 .option:hover {
-  background-color: #283650;
+  background-color: #18304a;
   border-color: var(--accent);
 }
 
@@ -296,7 +297,7 @@ p {
 
 .short-answer:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(242, 182, 50, 0.12);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
 }
 
 /* Question navigation */
@@ -322,15 +323,15 @@ p {
 }
 
 .qdot.answered {
-  background-color: #51401e;
+  background-color: #0e3a47;
   border-color: var(--accent);
-  color: #ffda85;
+  color: #a5f3fc;
 }
 
 .qdot.current {
   background-color: var(--accent);
   border-color: var(--accent);
-  color: #151d2b;
+  color: #04121a;
 }
 
 .actions {
@@ -379,7 +380,7 @@ p {
 }
 
 .chip.mixed {
-  background-color: #293750;
+  background-color: #1e3a52;
   color: #c3d0e2;
 }
 
@@ -413,7 +414,7 @@ p {
   border-radius: 50%;
   background: conic-gradient(
     var(--success) calc(var(--pct, 0) * 1%),
-    #293750 0
+    #1e3a52 0
   );
   display: flex;
   justify-content: center;
@@ -423,14 +424,14 @@ p {
 .score-ring.mid {
   background: conic-gradient(
     #e9a000 calc(var(--pct, 0) * 1%),
-    #293750 0
+    #1e3a52 0
   );
 }
 
 .score-ring.low {
   background: conic-gradient(
     var(--danger) calc(var(--pct, 0) * 1%),
-    #293750 0
+    #1e3a52 0
   );
 }
 
@@ -540,7 +541,7 @@ p {
 }
 
 .result-item.skipped .tag {
-  background-color: #293750;
+  background-color: #1e3a52;
   color: #c3d0e2;
 }
 
@@ -549,8 +550,8 @@ p {
 .result-item .why {
   margin: 18px 0 0;
   padding: 15px 18px;
-  background-color: #1b2d48;
-  border-left: 4px solid #6695e8;
+  background-color: #101c36;
+  border-left: 4px solid #818cf8;
   border-radius: 7px;
   color: #d8e5fa;
 }
@@ -561,7 +562,7 @@ p {
   font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
-  color: #8bb4ff;
+  color: #a5b4fc;
   margin-bottom: 5px;
 }
 
@@ -570,7 +571,7 @@ p {
 ======================================== */
 
 .card:has(#ai-feedback) {
-  background-color: #141f32;
+  background-color: #0c1522;
   border: 1px solid var(--border);
   border-top: 4px solid var(--accent);
   border-radius: var(--radius);
@@ -607,8 +608,8 @@ p {
 #ai-feedback p:last-child {
   margin-bottom: 0;
   padding: 14px 17px;
-  background-color: #49391c;
-  color: #ffe1a0;
+  background-color: #0e3a47;
+  color: #cffafe;
   border-radius: 8px;
   font-weight: 600;
 }
@@ -637,7 +638,7 @@ dialog::backdrop {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(11, 17, 32, 0.97);
+  background-color: rgba(5, 10, 18, 0.97);
   color: var(--primary);
   display: flex;
   justify-content: center;
@@ -715,18 +716,8 @@ dialog::backdrop {
 }
 
 /* ========================================
-   BOOKSHELF BACKGROUND
+   ICONS AND CARDS
 ======================================== */
-
-body {
-  min-height: 100vh;
-  background-color: var(--background);
-  /* first layer darkens the shelves, second layer is the shelves */
-  background-image:
-    linear-gradient(rgba(11, 17, 32, 0.68), rgba(11, 17, 32, 0.68)),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='360'%3E%3Crect width='480' height='360' fill='%230b1120'/%3E%3Crect x='4' y='21' width='17' height='87' rx='2' fill='%231f3550'/%3E%3Cpath d='M7 33h11M7 94h11' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='46' y='23' width='16' height='85' rx='2' fill='%2335304f'/%3E%3Cpath d='M49 35h10M49 94h10' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='87' y='41' width='14' height='67' rx='2' fill='%234d3f22'/%3E%3Cpath d='M90 53h8M90 94h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='104' y='41' width='20' height='67' rx='2' fill='%2335304f'/%3E%3Cpath d='M107 53h14M107 94h14' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='127' y='32' width='16' height='76' rx='2' fill='%231f3550'/%3E%3Cpath d='M130 44h10M130 94h10' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='146' y='21' width='14' height='87' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M149 33h8M149 94h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='163' y='38' width='14' height='70' rx='2' fill='%2324453f'/%3E%3Cpath d='M166 50h8M166 94h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='180' y='27' width='16' height='81' rx='2' fill='%2335304f'/%3E%3Cpath d='M183 39h10M183 94h10' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='199' y='40' width='18' height='68' rx='2' fill='%2335304f'/%3E%3Cpath d='M202 52h12M202 94h12' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='220' y='23' width='19' height='85' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M223 35h13M223 94h13' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='242' y='43' width='15' height='65' rx='2' fill='%2335304f'/%3E%3Cpath d='M245 55h9M245 94h9' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='260' y='26' width='26' height='82' rx='2' fill='%234d3f22'/%3E%3Cpath d='M263 38h20M263 94h20' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='289' y='23' width='27' height='85' rx='2' fill='%2324453f'/%3E%3Cpath d='M292 35h21M292 94h21' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='319' y='31' width='18' height='77' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M322 43h12M322 94h12' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='340' y='25' width='28' height='83' rx='2' fill='%231f3550'/%3E%3Cpath d='M343 37h22M343 94h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='371' y='39' width='15' height='69' rx='2' fill='%2335304f'/%3E%3Cpath d='M374 51h9M374 94h9' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='389' y='37' width='23' height='71' rx='2' fill='%234d3f22'/%3E%3Cpath d='M392 49h17M392 94h17' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='415' y='26' width='15' height='82' rx='2' fill='%2324453f'/%3E%3Cpath d='M418 38h9M418 94h9' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='433' y='17' width='28' height='91' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M436 29h22M436 94h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='464' y='16' width='12' height='92' rx='2' fill='%231f3550'/%3E%3Cpath d='M467 28h6M467 94h6' stroke='%238a7a52' stroke-width='2'/%3E%3Crect y='108' width='480' height='12' fill='%231c2940'/%3E%3Crect y='108' width='480' height='2' fill='%2334456a'/%3E%3Crect x='4' y='147' width='14' height='81' rx='2' fill='%231f3550'/%3E%3Cpath d='M7 159h8M7 214h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='21' y='148' width='27' height='80' rx='2' fill='%231f3550'/%3E%3Cpath d='M24 160h21M24 214h21' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='51' y='165' width='24' height='63' rx='2' fill='%234d3f22'/%3E%3Cpath d='M54 177h18M54 214h18' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='78' y='135' width='16' height='93' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M81 147h10M81 214h10' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='97' y='158' width='22' height='70' rx='2' fill='%231f3550'/%3E%3Cpath d='M100 170h16M100 214h16' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='122' y='135' width='25' height='93' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M125 147h19M125 214h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='150' y='149' width='25' height='79' rx='2' fill='%234a2c38'/%3E%3Cpath d='M153 161h19M153 214h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='178' y='140' width='21' height='88' rx='2' fill='%2324453f'/%3E%3Cpath d='M181 152h15M181 214h15' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='202' y='152' width='25' height='76' rx='2' fill='%234a2c38'/%3E%3Cpath d='M205 164h19M205 214h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='230' y='152' width='17' height='76' rx='2' fill='%231f3550'/%3E%3Cpath d='M233 164h11M233 214h11' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='250' y='155' width='28' height='73' rx='2' fill='%2324453f'/%3E%3Cpath d='M253 167h22M253 214h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='281' y='140' width='17' height='88' rx='2' fill='%2335304f'/%3E%3Cpath d='M284 152h11M284 214h11' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='301' y='158' width='23' height='70' rx='2' fill='%231f3550'/%3E%3Cpath d='M304 170h17M304 214h17' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='327' y='137' width='14' height='91' rx='2' fill='%23503327'/%3E%3Cpath d='M330 149h8M330 214h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='344' y='141' width='25' height='87' rx='2' fill='%234d3f22'/%3E%3Cpath d='M347 153h19M347 214h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='372' y='141' width='28' height='87' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M375 153h22M375 214h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='403' y='138' width='19' height='90' rx='2' fill='%234a2c38'/%3E%3Cpath d='M406 150h13M406 214h13' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='425' y='160' width='14' height='68' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M428 172h8M428 214h8' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='442' y='143' width='16' height='85' rx='2' fill='%2335304f'/%3E%3Cpath d='M445 155h10M445 214h10' stroke='%238a7a52' stroke-width='2'/%3E%3Crect y='228' width='480' height='12' fill='%231c2940'/%3E%3Crect y='228' width='480' height='2' fill='%2334456a'/%3E%3Crect x='4' y='277' width='25' height='71' rx='2' fill='%231f3550'/%3E%3Cpath d='M7 289h19M7 334h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='32' y='263' width='24' height='85' rx='2' fill='%234d3f22'/%3E%3Cpath d='M35 275h18M35 334h18' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='59' y='257' width='28' height='91' rx='2' fill='%234d3f22'/%3E%3Cpath d='M62 269h22M62 334h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='90' y='277' width='15' height='71' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M93 289h9M93 334h9' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='108' y='256' width='21' height='92' rx='2' fill='%23503327'/%3E%3Cpath d='M111 268h15M111 334h15' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='132' y='273' width='13' height='75' rx='2' fill='%2335304f'/%3E%3Cpath d='M135 285h7M135 334h7' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='148' y='253' width='13' height='95' rx='2' fill='%2324453f'/%3E%3Cpath d='M151 265h7M151 334h7' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='164' y='270' width='15' height='78' rx='2' fill='%2335304f'/%3E%3Cpath d='M167 282h9M167 334h9' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='182' y='264' width='18' height='84' rx='2' fill='%23503327'/%3E%3Cpath d='M185 276h12M185 334h12' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='203' y='272' width='23' height='76' rx='2' fill='%2335304f'/%3E%3Cpath d='M206 284h17M206 334h17' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='229' y='271' width='19' height='77' rx='2' fill='%23503327'/%3E%3Cpath d='M232 283h13M232 334h13' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='251' y='274' width='20' height='74' rx='2' fill='%2335304f'/%3E%3Cpath d='M254 286h14M254 334h14' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='274' y='285' width='13' height='63' rx='2' fill='%23503327'/%3E%3Cpath d='M277 297h7M277 334h7' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='290' y='274' width='21' height='74' rx='2' fill='%231f3550'/%3E%3Cpath d='M293 286h15M293 334h15' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='314' y='258' width='24' height='90' rx='2' fill='%23503327'/%3E%3Cpath d='M317 270h18M317 334h18' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='341' y='263' width='24' height='85' rx='2' fill='%232b3a5c'/%3E%3Cpath d='M344 275h18M344 334h18' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='368' y='256' width='20' height='92' rx='2' fill='%234a2c38'/%3E%3Cpath d='M371 268h14M371 334h14' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='391' y='286' width='28' height='62' rx='2' fill='%234d3f22'/%3E%3Cpath d='M394 298h22M394 334h22' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='422' y='281' width='24' height='67' rx='2' fill='%23503327'/%3E%3Cpath d='M425 293h18M425 334h18' stroke='%238a7a52' stroke-width='2'/%3E%3Crect x='449' y='274' width='25' height='74' rx='2' fill='%234d3f22'/%3E%3Cpath d='M452 286h19M452 334h19' stroke='%238a7a52' stroke-width='2'/%3E%3Crect y='348' width='480' height='12' fill='%231c2940'/%3E%3Crect y='348' width='480' height='2' fill='%2334456a'/%3E%3C/svg%3E");
-  background-attachment: fixed;
-}
 
 .material-symbols-outlined {
   vertical-align: middle;
@@ -783,5 +774,60 @@ body {
 /* easier-to-read heading */
 #view-home > h1,
 #view-home > p {
-  text-shadow: 0 2px 8px #000;
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.35);
+}
+
+.btn .material-symbols-outlined {
+  font-size: 20px;
+}
+
+/* ========================================
+   TECH STYLE
+======================================== */
+
+/* grid background, like graph paper */
+body {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-attachment: fixed;
+}
+
+/* code font for titles and buttons */
+h1, h2, h3, .brand, .btn, .qdot, .option .key, #score-pct {
+  font-family: var(--code-font);
+}
+
+h1 {
+  font-size: 30px;
+}
+
+.quiz-card h3 {
+  font-size: 17px;
+}
+
+/* terminal prompt before the main heading */
+#view-home > h1::before {
+  content: "> ";
+  color: var(--primary);
+}
+
+/* neon glow */
+.topbar {
+  border-bottom: 1px solid var(--primary);
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.2);
+}
+
+.quiz-card {
+  border-top: 3px solid var(--primary);
+}
+
+.quiz-card:hover {
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.25);
+}
+
+#next-btn.submit {
+  background-color: var(--success);
 }
