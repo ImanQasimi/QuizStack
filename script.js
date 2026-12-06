@@ -61,7 +61,15 @@ function clean(text) {
 }
 
 /* ----- Icons (Google Material Symbols) ----- */
-const ICONS = { 1: "code", 2: "database", 3: "security" };
+// one icon per quiz id (the order they are inserted in seed.sql)
+const ICONS = {
+  1: "sort",
+  2: "format_list_bulleted",
+  3: "data_array",
+  4: "account_tree",
+  5: "lan",
+  6: "public",
+};
 
 function quizIcon(id) {
   return el("span", { class: "material-symbols-outlined quiz-icon", "aria-hidden": "true" }, ICONS[id] || "menu_book");

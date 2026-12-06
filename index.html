@@ -1,112 +1,161 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quiz Stack</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Stack</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="topbar">
+      <a href="#" class="brand" id="brand"
+        ><span class="material-symbols-outlined" aria-hidden="true"
+          >school</span
+        >
+        QuizStack</a
+      >
+    </header>
 
-  <!-- Header -->
-  <header class="topbar">
-    <a href="#" class="brand" id="brand"><span class="material-symbols-outlined" aria-hidden="true">school</span> QuizStack</a>
-  </header>
+    <!-- Error message -->
+    <div id="error-banner" class="banner" hidden>
+      <span id="error-text">Something went wrong talking to the server.</span>
+      <button class="btn" id="error-retry" type="button">Retry</button>
+    </div>
 
-  <!-- Error message -->
-  <div id="error-banner" class="banner" hidden>
-    <span id="error-text">Something went wrong talking to the server.</span>
-    <button class="btn" id="error-retry" type="button">Retry</button>
-  </div>
+    <main class="wrap">
+      <!-- Home page -->
+      <section id="view-home" class="view">
+        <h1>
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >menu_book</span
+          >
+          Quizzes
+        </h1>
+        <p>After you submit, you'll see your score and what to review.</p>
+        <div id="quiz-grid"></div>
+      </section>
 
-  <main class="wrap">
-
-    <!-- Home page -->
-    <section id="view-home" class="view">
-      <h1><span class="material-symbols-outlined" aria-hidden="true">menu_book</span> Quizzes</h1>
-      <p>After you submit, you'll see your score and what to review.</p>
-      <div id="quiz-grid"></div>
-    </section>
-
-    <!-- Quiz page -->
-    <section id="view-quiz" class="view" hidden>
-      <div class="quiz-head">
-        <div>
-          <p id="quiz-subject"></p>
-          <h2 id="quiz-title"></h2>
+      <!-- Quiz page -->
+      <section id="view-quiz" class="view" hidden>
+        <div class="quiz-head">
+          <div>
+            <p id="quiz-subject"></p>
+            <h2 id="quiz-title"></h2>
+          </div>
+          <button class="btn btn-ghost" id="quit-btn" type="button">
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >close</span
+            >
+            Exit quiz
+          </button>
         </div>
-        <button class="btn btn-ghost" id="quit-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">close</span> Exit quiz</button>
-      </div>
 
-      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
-      <p id="progress-label"></p>
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p id="progress-label"></p>
 
-      <div class="card question-card" id="question-card"></div>
+        <div class="card question-card" id="question-card"></div>
 
-      <div class="qnav" id="qnav"></div>
+        <div class="qnav" id="qnav"></div>
 
-      <div class="actions">
-        <button class="btn btn-ghost" id="prev-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Previous</button>
-        <button class="btn" id="next-btn" type="button">Next</button>
-      </div>
-    </section>
+        <div class="actions">
+          <button class="btn btn-ghost" id="prev-btn" type="button">
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >arrow_back</span
+            >
+            Previous
+          </button>
+          <button class="btn" id="next-btn" type="button">Next</button>
+        </div>
+      </section>
 
-    <!-- Results page -->
-    <section id="view-results" class="view" hidden>
-      <div class="results-top">
-        <div class="score-ring" id="score-ring">
-          <div class="score-inner">
-            <strong id="score-pct">0%</strong>
-            <span id="score-frac">0 / 0</span>
+      <!-- Results page -->
+      <section id="view-results" class="view" hidden>
+        <div class="results-top">
+          <div class="score-ring" id="score-ring">
+            <div class="score-inner">
+              <strong id="score-pct">0%</strong>
+              <span id="score-frac">0 / 0</span>
+            </div>
+          </div>
+          <div>
+            <h2 id="results-title"></h2>
+            <p id="results-summary"></p>
+            <div class="actions left">
+              <button class="btn" id="retake-btn" type="button">
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >refresh</span
+                >
+                Retake quiz
+              </button>
+              <button class="btn btn-ghost" id="home-btn" type="button">
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >home</span
+                >
+                All quizzes
+              </button>
+            </div>
           </div>
         </div>
-        <div>
-          <h2 id="results-title"></h2>
-          <p id="results-summary"></p>
-          <div class="actions left">
-            <button class="btn" id="retake-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">refresh</span> Retake quiz</button>
-            <button class="btn btn-ghost" id="home-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">home</span> All quizzes</button>
-          </div>
+
+        <div class="card">
+          <h3>
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >auto_awesome</span
+            >
+            AI feedback
+          </h3>
+          <p class="muted">
+            Short answers and overall performance evaluated by Groq.
+          </p>
+          <div id="ai-feedback"></div>
         </div>
-      </div>
 
-      <div class="card">
-        <h3><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span> AI feedback</h3>
-        <div id="ai-feedback"></div>
-      </div>
+        <h3>
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >checklist</span
+          >
+          Question breakdown
+        </h3>
+        <div id="breakdown"></div>
+      </section>
+    </main>
 
-      <h3><span class="material-symbols-outlined" aria-hidden="true">checklist</span> Question breakdown</h3>
-      <div id="breakdown"></div>
-    </section>
-  </main>
+    <!-- Popup for unanswered questions -->
+    <dialog id="confirm-dialog">
+      <form method="dialog">
+        <h3>Submit with unanswered questions?</h3>
+        <p id="confirm-text"></p>
+        <div class="actions">
+          <button class="btn btn-ghost" value="cancel">Keep answering</button>
+          <button class="btn" value="ok">Submit anyway</button>
+        </div>
+      </form>
+    </dialog>
 
-  <!-- Popup for unanswered questions -->
-  <dialog id="confirm-dialog">
-    <form method="dialog">
-      <h3>Submit with unanswered questions?</h3>
-      <p id="confirm-text"></p>
-      <div class="actions">
-        <button class="btn btn-ghost" value="cancel">Keep answering</button>
-        <button class="btn" value="ok">Submit anyway</button>
-      </div>
-    </form>
-  </dialog>
+    <!-- Loading screen -->
+    <div id="loading" class="loading" hidden>
+      <p id="loading-text">Loading...</p>
+    </div>
 
-  <!-- Loading screen -->
-  <div id="loading" class="loading" hidden>
-    <p id="loading-text">Loading...</p>
-  </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <span
+        >ITEC 4020 - Team QuizStack - Adonias Berhanu, Iqra Inam &amp; Iman
+        Qasimi</span
+      >
+      <label hidden>
+        <input type="checkbox" id="sim-error" />
+        Mock: simulate server error
+      </label>
+    </footer>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <span>ITEC 4020 - Team QuizStack - Adonias Berhanu, Iqra Inam &amp; Iman Qasimi</span>
-    <label hidden>
-      <input type="checkbox" id="sim-error">
-      Mock: simulate server error
-    </label>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

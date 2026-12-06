@@ -1,0 +1,2614 @@
+{
+  "generatedBy": "database/prepare-dataset.js",
+  "difficultyRule": "Sets are ranked by the average score real students got on their short-answer questions (0-1): 2 highest = easy, 2 middle = medium, 2 lowest = hard.",
+  "quizzes": [
+    {
+      "slug": "sorting",
+      "title": "Sorting, Recursion & Algorithm Analysis",
+      "subject": "Algorithms",
+      "description": "Sorting algorithms, recursion and measuring algorithm efficiency.",
+      "avgStudentScore": 0.869,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "What is the definition of an algorithm in computer science?",
+          "options": [
+            "Set of computer instructions",
+            "A functional module in a programming language",
+            "A description of the steps to solve a specific problem, which is a finite sequence of instructions.",
+            "Methods for solving problems"
+          ],
+          "answer": "A description of the steps to solve a specific problem, which is a finite sequence of instructions.",
+          "explanation": "The correct answer is: A description of the steps to solve a specific problem, which is a finite sequence of instructions.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:14"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "The time complexity of a certain algorithm is O(n^2), indicating that the algorithm's ___",
+          "options": [
+            "The problem size is directly proportional to n^2.",
+            "The execution time is directly proportional to n^2.",
+            "The problem size is n^2.",
+            "Execution time equals n^2."
+          ],
+          "answer": "The execution time is directly proportional to n^2.",
+          "explanation": "The correct answer is: The execution time is directly proportional to n^2.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:24"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "How is the stability of a sorting algorithm defined?",
+          "options": [
+            "An algorithm that occupies less space is stable.",
+            "An algorithm with fast execution speed is stable.",
+            "All sorting algorithms are stable.",
+            "An algorithm is considered stable if elements with the same key maintain their relative order."
+          ],
+          "answer": "An algorithm is considered stable if elements with the same key maintain their relative order.",
+          "explanation": "The correct answer is: An algorithm is considered stable if elements with the same key maintain their relative order.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:322"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the basic idea of direct insertion sort?",
+          "options": [
+            "Sort by swapping adjacent elements.",
+            "Merge all elements into an ordered sequence once.",
+            "Insert each record to be sorted into the already sorted subsequence.",
+            "Select the smallest element each time and place it at the end of the sorted sequence."
+          ],
+          "answer": "Insert each record to be sorted into the already sorted subsequence.",
+          "explanation": "The correct answer is: Insert each record to be sorted into the already sorted subsequence.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:325"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the basic operation of bubble sort?",
+          "options": [
+            "Merge all elements into one ordered sequence once.",
+            "Compare and swap adjacent elements one by one.",
+            "Use the increment sequence to segment the table for sorting.",
+            "Select the smallest element and place it at the end of the sorted sequence."
+          ],
+          "answer": "Compare and swap adjacent elements one by one.",
+          "explanation": "The correct answer is: Compare and swap adjacent elements one by one.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:332"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the basic idea of quicksort?",
+          "options": [
+            "Divide the table to be sorted into two parts through a single pass of sorting.",
+            "Merge all elements into an ordered sequence once.",
+            "Use incremental sequence to segment the table for sorting.",
+            "Select the smallest element and place it at the end of the sorted sequence."
+          ],
+          "answer": "Divide the table to be sorted into two parts through a single pass of sorting.",
+          "explanation": "The correct answer is: Divide the table to be sorted into two parts through a single pass of sorting.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:336"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What are the basic steps of simple selection sort?",
+          "options": [
+            "Compare adjacent elements in sequence and swap them.",
+            "Insert elements into the sorted sequence in order.",
+            "Use the divide and conquer method to sort elements.",
+            "Select the element with the smallest key from the elements to be sorted and swap it with the first element."
+          ],
+          "answer": "Select the element with the smallest key from the elements to be sorted and swap it with the first element.",
+          "explanation": "The correct answer is: Select the element with the smallest key from the elements to be sorted and swap it with the first element.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:339"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the time complexity of simple selection sort?",
+          "options": [
+            "O(n)",
+            "O(n^1.3)",
+            "O(n^2)",
+            "O(nlogn)"
+          ],
+          "answer": "O(n^2)",
+          "explanation": "The correct answer is: O(n^2). (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:340"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "Among the following sorting algorithms, ___ does not require comparison of keys.",
+          "options": [
+            "Quick Sort",
+            "Merge Sort",
+            "Heap Sort",
+            "Radix Sort"
+          ],
+          "answer": "Radix Sort",
+          "explanation": "The correct answer is: Radix Sort. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:369"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the time complexity of heap sort?",
+          "options": [
+            "O(n)",
+            "O(n^2)",
+            "O(nlogn)",
+            "O(logn)"
+          ],
+          "answer": "O(nlogn)",
+          "explanation": "The correct answer is: O(nlogn). (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2224"
+        },
+        {
+          "type": "true-false",
+          "text": "Algorithms possess characteristics such as finiteness, determinacy, feasibility, input, and output.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:387"
+        },
+        {
+          "type": "true-false",
+          "text": "Designing a good algorithm typically requires consideration of correctness, readability, robustness, efficiency, and low storage requirements.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:388"
+        },
+        {
+          "type": "true-false",
+          "text": "Sorting is the process of arranging the elements in a list in a random order.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:466"
+        },
+        {
+          "type": "true-false",
+          "text": "The average time complexity of direct insertion sort is O(n^2).",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:468"
+        },
+        {
+          "type": "true-false",
+          "text": "The best-case time complexity of quicksort is O(n^1.3).",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:469"
+        },
+        {
+          "type": "true-false",
+          "text": "Simple selection sort does not necessarily select an element to place in its final position after one pass of scanning.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2239"
+        },
+        {
+          "type": "short-answer",
+          "text": "In one sentence, what is the main idea implemented by insertion sort?",
+          "answer": "Taking one array element at a time, from left to right, it inserts it in the right position among the already sorted elements on its left.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:5.1",
+          "avgScore": 0.843,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Starting at the beginning of an array, take each element in order and place it in it's correct position relative to all previously sorted elements.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.1#9"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Take a number and choose a pivot point and insert the number in the correct position from the pivot point.",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.1#12"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Compare two numbers at a time and swap until the entire list is sorted.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.1#5"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "In one sentence, what is the main idea implemented by selection sort?",
+          "answer": "Taking one array element at a time, from left to right, it identifies the minimum from the remaining elements and swaps it with the current element.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:5.2",
+          "avgScore": 0.939,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Places the smallest item in the list at position 1, and then proceeds to each value until the last position of the ray is reached.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.2#17"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "To sort the elements by comparing two elements and swapping the smaller one to sort the elements in the array.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.2#10"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "To put the biggest element at the end of the list and place the next highest element behind it, and so on.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.2#25"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the number of operations for insertion sort under a best-case scenario, and what is the best-case scenario?",
+          "answer": "N (the length of the array) operations achieved for a sorted array.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:5.3",
+          "avgScore": 0.764,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the base case for a recursive implementation of merge sort?",
+          "answer": "When the size of the array to be sorted is 1 (or 2)",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:5.4",
+          "avgScore": 0.825,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "there is one object in the split array to sort.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.4#5"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "when each half or the original array has nothing else to sort, and puts the halfs back together",
+              "humanScore": 2.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.4#26"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "if (right > left) { mid = (right + left) / 2; m_sort(numbers, temp, left, mid); m_sort(numbers, temp, mid+1, right); merge(numbers, temp, left, mid+1, right); }",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:5.4#20"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "Briefly describe in one sentence how does merge sort work?",
+          "answer": "It splits the original array into two, sorts each of the two halves, and then merges the sorted arrays.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:11.10",
+          "avgScore": 0.973,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Take the initial array and split it into two, temporary, smaller arrays, sort the two smaller arrays, and merge them back into a single array.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.10#22"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "A merge sort works by removing all items to sepperate memory locations and merging them back together in order.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.10#2"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "merge sort splits an array of elements into smaller and smaller array's till the value of 1 is reached.",
+              "humanScore": 4,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.10#30"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the experimental approach for measuring the running time of an algorithm?",
+          "answer": "Implement the algorithm and measure the physical running time.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:12.2",
+          "avgScore": 0.736,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Order the following functions by their running time: n^2; log(log n) ; 2^(log n) ; n! ; n^3.",
+          "answer": "log(log n); 2^(log n) ; n^2 ; n^3; n!",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:12.3",
+          "avgScore": 0.788,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "When defining a recursive function, what are possible causes for infinite recursion?",
+          "answer": "If the recursion step is defined incorrectly, or if the base case is not included.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:3.6",
+          "avgScore": 0.926,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the similarities between iteration and recursion?",
+          "answer": "They both involve repetition; they both have termination tests; they can both occur infinitely.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:3.7",
+          "avgScore": 0.842,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a recursive function?",
+          "answer": "A function that calls itself.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:11.5",
+          "avgScore": 0.947,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the alternative way to solve a problem that could be solved through recursive functions?",
+          "answer": "Through iteration.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:11.6",
+          "avgScore": 0.973,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Briefly describe the divide-and-conquer paradigm.",
+          "answer": "Divide a problem into smaller subproblems, solve them recursively, and then combine the solutions into a solution for the original problem.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:11.9",
+          "avgScore": 0.87,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "When a problem is too big, split it into smaller problems of the same type, and solve those, then from the solutions of the smaller problem, give the solution to the larger original problem.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.9#29"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "You take a class and break down everything it is supposed to do into easily managed functions.",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.9#27"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "to divide one larger string/line of values and sepereate them into smallers lines to easily manipulate them and then replace them in the order in which they should be.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:11.9#6"
+            }
+          ]
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "slug": "lists",
+      "title": "Linked Lists, Stacks & Queues",
+      "subject": "Data Structures",
+      "description": "Linked lists, stacks and queues: how they work and when to use them.",
+      "avgStudentScore": 0.863,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "Each element in a singly linked list typically contains which parts?",
+          "options": [
+            "Data element and two pointers respectively pointing to the previous and next elements.",
+            "Data Element Only",
+            "Data element and a pointer to the previous element",
+            "Data element and pointer to the next element"
+          ],
+          "answer": "Data element and pointer to the next element",
+          "explanation": "The correct answer is: Data element and pointer to the next element. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:37"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the correct description of the traversal operation in a doubly linked list?",
+          "options": [
+            "Traversal can start from any node, moving forwards or backwards.",
+            "Traversal can only be performed in reverse starting from the tail node.",
+            "During traversal, only data nodes can be accessed; the head and tail nodes cannot be accessed.",
+            "Traversal can only be performed starting from the head node and moving backwards."
+          ],
+          "answer": "Traversal can start from any node, moving forwards or backwards.",
+          "explanation": "The correct answer is: Traversal can start from any node, moving forwards or backwards.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:49"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What are the types of storage methods for a stack?",
+          "options": [
+            "Sequential storage only",
+            "Distributed Storage",
+            "Chain storage only",
+            "Sequential storage and linked storage"
+          ],
+          "answer": "Sequential storage and linked storage",
+          "explanation": "The correct answer is: Sequential storage and linked storage. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:73"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the main purpose of the GetTop operation in a sequential stack?",
+          "options": [
+            "Return the value of the top element of the stack without removing it.",
+            "Check if the stack is empty.",
+            "Push an element onto the stack.",
+            "Initialize the stack"
+          ],
+          "answer": "Return the value of the top element of the stack without removing it.",
+          "explanation": "The correct answer is: Return the value of the top element of the stack without removing it.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:76"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What characteristics distinguish a linked stack from a sequential stack?",
+          "options": [
+            "Low storage space utilization",
+            "Can only store a finite number of elements",
+            "Requires more time for data access.",
+            "Stack overflow will not occur, facilitating the shared storage space among multiple stacks."
+          ],
+          "answer": "Stack overflow will not occur, facilitating the shared storage space among multiple stacks.",
+          "explanation": "The correct answer is: Stack overflow will not occur, facilitating the shared storage space among multiple stacks.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:78"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the main difference between a stack and a queue?",
+          "options": [
+            "Their modes of operation are different.",
+            "Their storage structures are different.",
+            "Their application scenarios are completely different.",
+            "They handle different types of data."
+          ],
+          "answer": "Their modes of operation are different.",
+          "explanation": "The correct answer is: Their modes of operation are different.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:79"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What can the operational characteristics of a queue be summarized as?",
+          "options": [
+            "First In, First Out (FIFO)",
+            "Random Access",
+            "Operations are only allowed at one end.",
+            "Last In, First Out (LIFO)"
+          ],
+          "answer": "First In, First Out (FIFO)",
+          "explanation": "The correct answer is: First In, First Out (FIFO). (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:80"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "How is the EnQueue operation for a linked queue implemented?",
+          "options": [
+            "Directly add elements to the front of the queue.",
+            "Check the queue empty condition, then add the element.",
+            "First, remove the element at the head of the queue, then add an element to the tail of the queue.",
+            "Create a new node and add it to the end of the queue."
+          ],
+          "answer": "Create a new node and add it to the end of the queue.",
+          "explanation": "The correct answer is: Create a new node and add it to the end of the queue.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:87"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "___ is not a basic operation of a stack.",
+          "options": [
+            "Remove the bottom element of the stack.",
+            "Determine if the stack is empty.",
+            "Pop the top element from the stack.",
+            "Empty the stack."
+          ],
+          "answer": "Remove the bottom element of the stack.",
+          "explanation": "The correct answer is: Remove the bottom element of the stack.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:105"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "When performing the ___ operation, it is necessary to use a queue as auxiliary storage space.",
+          "options": [
+            "Search hash table",
+            "Depth-First Search Graph",
+            "Preorder (Root) Traversal of a Binary Tree",
+            "Breadth-First Search (BFS) Graph"
+          ],
+          "answer": "Breadth-First Search (BFS) Graph",
+          "explanation": "The correct answer is: Breadth-First Search (BFS) Graph. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:131"
+        },
+        {
+          "type": "true-false",
+          "text": "In the ListInsert function of the sequential list, when inserting an element into the middle position of the list, it is necessary to move all elements after the insertion position.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:392"
+        },
+        {
+          "type": "true-false",
+          "text": "In the List_TailInsert function for creating a singly linked list using the tail insertion method, the new node is inserted at the tail in the list.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:396"
+        },
+        {
+          "type": "true-false",
+          "text": "The application of queues in page replacement algorithms is to manage memory pages.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:405"
+        },
+        {
+          "type": "true-false",
+          "text": "The most suitable linked list for implementing a queue is a non-circular singly linked list with a front pointer and a rear pointer.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:409"
+        },
+        {
+          "type": "true-false",
+          "text": "When performing a deletion operation on a queue with linked storage, both the head and tail pointers need to be modified.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:410"
+        },
+        {
+          "type": "true-false",
+          "text": "The size of the storage space occupied by a sequential list is independent of the type of elements.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2228"
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a linked list?",
+          "answer": "A collection of elements that can be allocated dynamically.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.1",
+          "avgScore": 0.873,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the main advantage of linked lists over arrays?",
+          "answer": "The linked lists can be of variable length.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.2",
+          "avgScore": 0.958,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the main advantage of arrays over linked lists?",
+          "answer": "The elements in an array can be accessed directly (as opposed to linked lists, which require iterative traversal).",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.3",
+          "avgScore": 0.835,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Any entitiy in an array may accessed immediately, whereas a linked list must be traversed one item at a time because each object only points adjacent objects",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.3#20"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Array based implementation requires less memory than lined lists based implementation",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.3#21"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "You have to keep up with the head of the list.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.3#7"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "How are linked lists passed as arguments to a function?",
+          "answer": "By reference.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.4",
+          "avgScore": 0.769,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the difference between a circular linked list and a basic linked list?",
+          "answer": "The last element in a circular linked list points to the head of the list.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.5",
+          "avgScore": 0.904,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the main advantage of a doubly-linked list over a basic linked list?",
+          "answer": "All the deletion and insertion operations can be performed in constant time, including those operations performed before a given location in the list or at the end of the list.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.6",
+          "avgScore": 0.738,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Gives faster times for some operations such as insertion and deletion",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.6#25"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "you can traverse the list from front to back and back to front",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.6#6"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "The primary disadvantage of doubly linked lists are that (1) each node requires an extra pointer, requiring more space, and (2) the insertion or deletion of a node takes a bit longer (more pointer operations).",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:7.6#26"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the main disadvantage of a doubly-linked list over a basic linked list?",
+          "answer": "Extra space required to store the back pointers.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:7.7",
+          "avgScore": 0.815,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a stack?",
+          "answer": "A data structure that can store elements, which has the property that the last item added will be the first to be removed (or last-in-first-out)",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.1",
+          "avgScore": 0.889,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "An ADT that stores a set of elements in a particular order. The stack principles are LIFO. The last item inserted in the list is the first out.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:8.1#18"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "An abstract data type that stores a set of elements in a particular order.",
+              "humanScore": 2.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:8.1#19"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Stores a set of elements in a particular order.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:8.1#3"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the two main functions defined by a stack?",
+          "answer": "push and pop",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.2",
+          "avgScore": 1,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How can you implement a stack with an array?",
+          "answer": "Keep the top of the stack toward the end of the array, so the push and pop operations will add or remove elements from the right side of the array.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.3",
+          "avgScore": 0.807,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How can you implement a stack with a list?",
+          "answer": "Keep the top of the stack pointing to the head of the linked list, so the push and pop operations will add or remove elements at the beginning of the list.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.4",
+          "avgScore": 0.73,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Which implementation (array-based vs. list-based) is preferred, and why?",
+          "answer": "Link-based, because they are dynamic (no size constraints)",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.5",
+          "avgScore": 0.856,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How are infix expressions evaluated by computers?",
+          "answer": "First, they are converted into postfix form, followed by an evaluation of the postfix expression.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.6",
+          "avgScore": 0.87,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What operations would you need to perform to find a given element on a stack?",
+          "answer": "Pop all the elements and store them on another stack until the element is found, then push back all the elements on the original stack.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:8.7",
+          "avgScore": 0.726,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a queue?",
+          "answer": "A data structure that can store elements, which has the property that the last item added will be the last to be removed (or first-in-first-out).",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.1",
+          "avgScore": 0.978,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the two main functions defined by a queue?",
+          "answer": "enqueue and dequeue",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.2",
+          "avgScore": 0.981,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How can you implement a queue with an array?",
+          "answer": "Use a circular array. Keep the rear of the queue toward the end of the array, and the front toward the beginning, and allow the rear pointer to wrap around.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.3",
+          "avgScore": 0.744,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How can you implement a queue with a list?",
+          "answer": "Keep the rear of the queue pointing to the tail of the linked list, so the enqueue operation is done at the end of the list, and keep the front of the queue pointing to the head of the linked list, so the dequeue operation is done at the beginning of the list.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.4",
+          "avgScore": 0.804,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "A list can have unlimited elements in it. You can push a node onto the end of the list and pop the one in the front.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.4#1"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "linked list checking for front and rear. Keep enqueueing elements until front equal to rear -1.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.4#19"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "You can use list to represent the items in a queue.",
+              "humanScore": 1.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.4#4"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "Which implementation (array-based vs. list-based) is preferred for a queue, and why?",
+          "answer": "Link-based, because they are dynamic (no size constraints)",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.5",
+          "avgScore": 0.922,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Similar to stacks, linked lists are preferable for queues because the size can be adjusted.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.5#9"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "A list-based implementation would be preferred. The array is slightly more complicated, where you would need to keep track of both front and rear.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.5#4"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "array-based is preferred because all you have to keep track of is the array itself and the count.",
+              "humanScore": 1.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:9.5#10"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the stack operation corresponding to the enqueue operation in queues?",
+          "answer": "push",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.6",
+          "avgScore": 0.948,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What data structure is more appropriate for scheduling printing jobs at a printer, a stack or a queue?",
+          "answer": "queue",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:9.7",
+          "avgScore": 0.974,
+          "tests": []
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "slug": "arrays",
+      "title": "Arrays, Strings & Pointers",
+      "subject": "Data Structures",
+      "description": "Arrays, strings, pointers and how they are stored in memory.",
+      "avgStudentScore": 0.837,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "When two sequential stacks share the same one-dimensional array space, how are their stack bottoms and stack tops set?",
+          "options": [
+            "Two stacks with the same bottom end, extending in opposite directions from the top.",
+            "Two stacks with tops at the same end and bottoms extending in opposite directions.",
+            "Two stacks with bottoms at opposite ends and tops extending towards the middle.",
+            "The bottom and top of the stack are at the same end."
+          ],
+          "answer": "Two stacks with bottoms at opposite ends and tops extending towards the middle.",
+          "explanation": "The correct answer is: Two stacks with bottoms at opposite ends and tops extending towards the middle.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:77"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the row-major order formula for calculating the address of a two-dimensional array?",
+          "options": [
+            "LOC(i,j) = LOC(0,0) + (i*m + j)*L",
+            "LOC(i,j) = LOC(0,0) + (i+j)*L",
+            "LOC(i,j) = LOC(0,0) + (i + j*m) * L",
+            "LOC(i,j) = LOC(0,0) + (i + n + j) * L"
+          ],
+          "answer": "LOC(i,j) = LOC(0,0) + (i*m + j)*L",
+          "explanation": "The correct answer is: LOC(i,j) = LOC(0,0) + (i*m + j)*L. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:98"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is a string?",
+          "options": [
+            "A sequence of space characters",
+            "A finite sequence of arbitrary characters",
+            "A sequence consisting solely of special symbols",
+            "A sequence consisting solely of numbers"
+          ],
+          "answer": "A finite sequence of arbitrary characters",
+          "explanation": "The correct answer is: A finite sequence of arbitrary characters. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:135"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What does the length of a string refer to?",
+          "options": [
+            "Total number of characters in the string",
+            "The number of special characters in the string",
+            "The number of space characters in a string",
+            "The number of numeric characters in a string"
+          ],
+          "answer": "Total number of characters in the string",
+          "explanation": "The correct answer is: Total number of characters in the string. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:136"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the difference between an empty string and a blank string?",
+          "options": [
+            "The empty string contains no characters, while the space string contains space characters.",
+            "The empty string and the blank string are of the same type of string.",
+            "The empty string contains the space character, while the space string contains no characters.",
+            "Both the empty string and the space string contain no characters."
+          ],
+          "answer": "The empty string contains no characters, while the space string contains space characters.",
+          "explanation": "The correct answer is: The empty string contains no characters, while the space string contains space characters.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:137"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the relationship between a substring and a main string?",
+          "options": [
+            "A substring is a sequence of consecutive characters in a main string.",
+            "Substring contains main string",
+            "Substrings and main strings are completely different.",
+            "A substring is longer than the main string."
+          ],
+          "answer": "A substring is a sequence of consecutive characters in a main string.",
+          "explanation": "The correct answer is: A substring is a sequence of consecutive characters in a main string.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:138"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the relationship between strings and linear lists?",
+          "options": [
+            "A string is a superset of a linear list.",
+            "Strings are a subset of linear lists.",
+            "A string is a special kind of linear list.",
+            "Strings and linear lists are completely different."
+          ],
+          "answer": "A string is a special kind of linear list.",
+          "explanation": "The correct answer is: A string is a special kind of linear list.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:139"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the function of the ClearString operation?",
+          "options": [
+            "Find the substring",
+            "Determine the position of the substring in the main string.",
+            "Concatenate two strings",
+            "Empty a string"
+          ],
+          "answer": "Empty a string",
+          "explanation": "The correct answer is: Empty a string. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:147"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the purpose of the SubString operation?",
+          "options": [
+            "Concatenate two strings",
+            "Retrieve a specific substring from the main string.",
+            "Determine the position of the substring in the main string.",
+            "Destroy a string"
+          ],
+          "answer": "Retrieve a specific substring from the main string.",
+          "explanation": "The correct answer is: Retrieve a specific substring from the main string.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:149"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the function of the next array in the KMP algorithm?",
+          "options": [
+            "Store the index of each character in the main string.",
+            "Indicate the position of each character in the pattern string.",
+            "Record the frequency of each character in the pattern string.",
+            "When the pattern string mismatches, it indicates the starting position for the next match."
+          ],
+          "answer": "When the pattern string mismatches, it indicates the starting position for the next match.",
+          "explanation": "The correct answer is: When the pattern string mismatches, it indicates the starting position for the next match.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:153"
+        },
+        {
+          "type": "true-false",
+          "text": "The circular queue is stored in the array A[0...n], and the operation for enqueuing is rear=(rear+1) mod (n+1).",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:408"
+        },
+        {
+          "type": "true-false",
+          "text": "The position of a character in the main string refers to the frequency of the character in the string.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:416"
+        },
+        {
+          "type": "true-false",
+          "text": "The StrEmpty operation is used to check if a string is empty.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:418"
+        },
+        {
+          "type": "true-false",
+          "text": "The operation of concatenation refers to finding the first occurrence of string S_1 in string S_2.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:421"
+        },
+        {
+          "type": "true-false",
+          "text": "The characteristic of the KMP algorithm is that the pointer of the main string does not decrease during pattern matching.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:422"
+        },
+        {
+          "type": "true-false",
+          "text": "The naive pattern matching algorithm is not suitable for string matching.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2230"
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the two different ways of specifying the length of an array?",
+          "answer": "In the array declaration, or by using an initializer list.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.1",
+          "avgScore": 0.88,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the main difference between strings declared using the type string versus strings declared using an array of characters?",
+          "answer": "The strings declared using an array of characters have a null element added at the end of the array.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.2",
+          "avgScore": 0.713,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How are arrays passed to functions?",
+          "answer": "by reference.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.3",
+          "avgScore": 0.88,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "by reference by default, unless you specify const, at which the later will make the array unmodifiable.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.3#18"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "the same way but with [] at the declaration and the actual function.",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.3#13"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "They are called by the function then the function must loop through the array to get the set of characters.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.3#17"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the difference between an array declared as static, and one that is not?",
+          "answer": "The arrays declared as static live throughout the life of the program; that is, they are initialized only once, when the function that declares the array it is first called.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.4",
+          "avgScore": 0.837,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How many dimensions need to be specified when passing a multi-dimensional array as an argument to a function?",
+          "answer": "All the dimensions, except the first one.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.5",
+          "avgScore": 0.74,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "all subsequent dimensions after the first dimension. first is not needed to be specified.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.5#20"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Multi dimensional arrays are accessed using more than 1 index, one for each dimension at least.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.5#30"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "None, just pass the array name.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:4.5#19"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "Using an index outside the bounds of the array generates an error. Is this a compilation error or a run-time error?",
+          "answer": "Run-time error.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.6",
+          "avgScore": 0.753,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "How are bi-dimensional arrays stored in memory, by rows or by columns?",
+          "answer": "By rows.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:4.7",
+          "avgScore": 0.857,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a pointer?",
+          "answer": "A variable that contains the address in memory of another variable.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.1",
+          "avgScore": 0.95,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What does the address (&) operator return?",
+          "answer": "The memory address of its operand.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.2",
+          "avgScore": 0.927,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What does the star (*) operator return?",
+          "answer": "An alias (synonym) for the name of the object that its operand points to in memory. It is the dereferencing operator.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.3",
+          "avgScore": 0.862,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "a synonym for the object to which its pointer operand points",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.3#24"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "The * operator returns the value of the object's memory address it precedes.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.3#14"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "will return zero or many characters placed before the operator",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.3#26"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "How can an array be addressed in pointer/offset notation?",
+          "answer": "By initializing a pointer to point to the first element of the array, and then incrementing this pointer with the index of the array element.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.4",
+          "avgScore": 0.75,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "you can have a pointer to the front of the array and add to the memory location (or offset from the initial value).",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.4#12"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "by referencing a pointer and referring to other pointers relative to the first pointer(pointer+1, pointer +2, etc)",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.4#20"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Takes the number of array elements and points to each at a time",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.4#15"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What does the sizeof operator return?",
+          "answer": "The size in bytes of its operand.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.5",
+          "avgScore": 0.862,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the different ways to pass a pointer to a function?",
+          "answer": "There are four ways: nonconstant pointer to constant data, nonconstant pointer to nonconstant data, constant pointer to constant data, constant pointer to nonconstant data.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.6",
+          "avgScore": 0.754,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Nonconstant pointer to nonconstant data, nonconstant pointer to constant data, constant pointer to nonconstant data, constant pointer to constant data.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.6#2"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "pass by value and pass by reference with reference or pointer arguments.",
+              "humanScore": 2.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.6#11"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "you can pass the reference or the dereference in a function",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:6.6#17"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a function pointer?",
+          "answer": "The address of the location in memory where the function code resides.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:6.7",
+          "avgScore": 0.958,
+          "tests": []
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "slug": "trees",
+      "title": "Trees",
+      "subject": "Data Structures",
+      "description": "Trees, binary trees, binary search trees and tree traversals.",
+      "avgStudentScore": 0.825,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "What is the relationship between the number of leaf nodes and the number of nodes with degree 2 in a non-empty binary tree?",
+          "options": [
+            "The number of leaf nodes is less than the number of nodes with degree 2.",
+            "The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.",
+            "The number of leaf nodes is equal to the number of nodes with degree 2.",
+            "The number of leaf nodes is more than the number of nodes with degree 2 plus 1."
+          ],
+          "answer": "The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.",
+          "explanation": "The correct answer is: The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:167"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "How to construct a binary search tree?",
+          "options": [
+            "Create a complete binary tree.",
+            "Create a balanced binary tree.",
+            "Starting from an empty tree, insert the given keys one by one.",
+            "Create a tree with only a root node."
+          ],
+          "answer": "Starting from an empty tree, insert the given keys one by one.",
+          "explanation": "The correct answer is: Starting from an empty tree, insert the given keys one by one.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:172"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "How is the insertion operation performed in a binary search tree?",
+          "options": [
+            "If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.",
+            "Always inserted as the root node.",
+            "Be sure not to insert as a leaf node",
+            "Random node insertion"
+          ],
+          "answer": "If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.",
+          "explanation": "The correct answer is: If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:173"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the process of recursive search in a binary search tree?",
+          "options": [
+            "Compare only the root nodes of the trees.",
+            "Compare all nodes until the key is found.",
+            "Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.",
+            "Nodes in a Randomized Search Tree"
+          ],
+          "answer": "Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.",
+          "explanation": "The correct answer is: Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:174"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the method for deleting a node with only one subtree in a binary search tree?",
+          "options": [
+            "Replace the node with its subtree.",
+            "Delete the entire subtree",
+            "Preserve the node but delete its subtree.",
+            "Replace the node with the leaf of its subtree."
+          ],
+          "answer": "Replace the node with its subtree.",
+          "explanation": "The correct answer is: Replace the node with its subtree.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:175"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the method for handling the deletion of leaf nodes in a binary search tree?",
+          "options": [
+            "Replace the leaf node with its left child.",
+            "Directly delete the leaf node",
+            "Replace the leaf node with its right child.",
+            "Keep the leaf node as an empty node."
+          ],
+          "answer": "Directly delete the leaf node",
+          "explanation": "The correct answer is: Directly delete the leaf node. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:177"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What does the efficiency of searching in a binary search tree depend on?",
+          "options": [
+            "The size of a tree",
+            "Tree width",
+            "Number of nodes in a tree",
+            "Depth of a tree"
+          ],
+          "answer": "Depth of a tree",
+          "explanation": "The correct answer is: Depth of a tree. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:180"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "A binary tree with 10 leaf nodes has ___ nodes with degree 2.",
+          "options": [
+            "11",
+            "9",
+            "10",
+            "8"
+          ],
+          "answer": "9",
+          "explanation": "The correct answer is: 9. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:183"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What are the characteristics of a complete binary tree?",
+          "options": [
+            "Binary tree with only left or right child",
+            "Leaf nodes only exist at the last level.",
+            "All leaf nodes are located on the last two levels.",
+            "Every layer is full."
+          ],
+          "answer": "All leaf nodes are located on the last two levels.",
+          "explanation": "The correct answer is: All leaf nodes are located on the last two levels.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2204"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What are the traversal methods for a binary tree?",
+          "options": [
+            "In-order, Post-order",
+            "Preorder, Inorder",
+            "Preorder, Postorder",
+            "Pre-order, In-order, Post-order"
+          ],
+          "answer": "Pre-order, In-order, Post-order",
+          "explanation": "The correct answer is: Pre-order, In-order, Post-order. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2205"
+        },
+        {
+          "type": "true-false",
+          "text": "The number of nodes in a tree is equal to the sum of the degrees of all nodes minus 1.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:424"
+        },
+        {
+          "type": "true-false",
+          "text": "The time complexity and space complexity of binary tree traversal are O(n) and O(n)",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:426"
+        },
+        {
+          "type": "true-false",
+          "text": "A threaded binary tree with n nodes contains n + 1 threads.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:428"
+        },
+        {
+          "type": "true-false",
+          "text": "In a complete binary tree, if a node does not have a left child, then it must be a leaf node.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:429"
+        },
+        {
+          "type": "true-false",
+          "text": "During an inorder traversal, the condition for n to come before m is that n is a descendant of m.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:432"
+        },
+        {
+          "type": "true-false",
+          "text": "Traversal of a pre-order threaded tree still requires the support of a stack.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:435"
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a tree?",
+          "answer": "A collection of nodes, which has a special node called root, and the rest of the nodes are partitioned into one or more disjoint sets, each set being a tree.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.1",
+          "avgScore": 0.804,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "A tree is a finite set of one or more nodes with a specially designated node called the root and the remaining nodes are partitioned into disjoint sets where each of these sets is a tree.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.1#2"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "A tree is a data structure where nodes are linked to each other in a hierarchical manner.",
+              "humanScore": 3.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.1#11"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "A nonlinear, two-dimensional data structure.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.1#21"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the height of a tree?",
+          "answer": "The length of the longest path from the root to any of its leaves.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.2",
+          "avgScore": 0.875,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a leaf?",
+          "answer": "A node that has no children.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.3",
+          "avgScore": 0.925,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "an element in a tree that has no children",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.3#20"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "A new item to the tree--a child",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.3#7"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "A leaf is a node with children, it is a terminating node.",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.3#8"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a binary tree?",
+          "answer": "A tree for which the maximum number of children per node is two.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.4",
+          "avgScore": 0.95,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "a tree with up to two children or a right subtree and/or a left subtree",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.4#7"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "A binary tree is a special type of inverted tree in which each element has only two branches below it.",
+              "humanScore": 4.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.4#24"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "a list of numbers that are ordered compared to how they compare to the other numbers already added in the tree",
+              "humanScore": 2,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.4#13"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is a binary search tree?",
+          "answer": "A binary tree that has the property that for any node the left child is smaller than the parent which in turn is smaller than the right child.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.5",
+          "avgScore": 0.863,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the inorder traversal of a binary tree?",
+          "answer": "Traverse the left subtree, then the root, then the right subtree.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.6",
+          "avgScore": 0.808,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "a traversal that visits the left branch first, then the parent node, then the right branch, recursively.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.6#18"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Traverses the binary tree in inorder. It lets you visit the nodes in order according to their data values.",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.6#3"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "in order starts with the root then does right child then left child recursively",
+              "humanScore": 1.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:10.6#11"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "How many comparisons does it take to find an element in a binary search tree?",
+          "answer": "The height of the tree (or log of the number of elements in the tree).",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:10.7",
+          "avgScore": 0.783,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the Euler tour traversal of a tree?",
+          "answer": "A walk around the tree, starting with the root, where each node is seen three times: from the left, from below, from the right.",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:12.8",
+          "avgScore": 0.714,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "The Euler tour traversal of a tree begins at the root and visits each node in the tree from the left, then bottom, then right sides.",
+              "humanScore": 5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:12.8#2"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "go to the bottom of the left sub tree and visit the parent and then its children",
+              "humanScore": 3,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:12.8#12"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "it is where you visit the parent then you vistit the children",
+              "humanScore": 1.5,
+              "teacherFeedback": null,
+              "sourceRef": "mohler:12.8#6"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "How do you delete a node from a binary search tree?",
+          "answer": "Find the node, then replace it with the leftmost node from its right subtree (or the rightmost node from its left subtree).",
+          "explanation": "Model answer written by the course instructor (Mohler dataset, University of North Texas).",
+          "source": "mohler",
+          "sourceRef": "mohler:12.9",
+          "avgScore": 0.7,
+          "tests": []
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "slug": "datalink",
+      "title": "Networks: Data Link & LANs",
+      "subject": "Networking",
+      "description": "Data link layer, Ethernet, CSMA/CD, switches, hubs and bridges.",
+      "avgStudentScore": 0.833,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "A collection of workstations connected by a hub ___",
+          "options": [
+            "Belong to the same collision domain, but not to the same broadcast domain.",
+            "Belong to different collision domains and also belong to different broadcast domains.",
+            "Belong to different collision domains, but the same broadcast domain.",
+            "Belong to the same collision domain and also belong to the same broadcast domain."
+          ],
+          "answer": "Belong to the same collision domain and also belong to the same broadcast domain.",
+          "explanation": "The correct answer is: Belong to the same collision domain and also belong to the same broadcast domain.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1162"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "When a port of the hub receives data, it ___",
+          "options": [
+            "Randomly select a port to forward.",
+            "Broadcast from all ports",
+            "Forward out from the appropriate port based on the destination address.",
+            "Broadcast out from all ports except the input port."
+          ],
+          "answer": "Broadcast out from all ports except the input port.",
+          "explanation": "The correct answer is: Broadcast out from all ports except the input port.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1178"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "The most fundamental service provided by the Data Link Layer is to reliably transmit data to the network layer of the target machine at the adjacent node. What is the basic unit of data?",
+          "options": [
+            "Data segment",
+            "Data Unit",
+            "Data packet",
+            "frame"
+          ],
+          "answer": "frame",
+          "explanation": "The correct answer is: frame. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1188"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the minimum length of an Ethernet frame in bytes?",
+          "options": [
+            "54",
+            "76",
+            "64",
+            "46"
+          ],
+          "answer": "64",
+          "explanation": "The correct answer is: 64. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1191"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What do the first 24 bits of a MAC address represent?",
+          "options": [
+            "Network Identifier",
+            "Regional Identification",
+            "Device Identification",
+            "Manufacturer's Mark"
+          ],
+          "answer": "Manufacturer's Mark",
+          "explanation": "The correct answer is: Manufacturer's Mark. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1195"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "Which error detection method is most commonly used in the data link layer?",
+          "options": [
+            "CRC Checksum",
+            "LRC Check",
+            "Parity Check",
+            "Checksum"
+          ],
+          "answer": "CRC Checksum",
+          "explanation": "The correct answer is: CRC Checksum. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1198"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "From the perspective of sliding window, when the send window is 1 and the receive window is also 1, it is equivalent to the ARQ ___ mode.",
+          "options": [
+            "Selective Repeat ARQ",
+            "Continuous ARQ",
+            "Stop-and-Wait",
+            "Go-Back-N ARQ"
+          ],
+          "answer": "Stop-and-Wait",
+          "explanation": "The correct answer is: Stop-and-Wait. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1230"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "In the following protocols, the one that will not experience collisions is ___",
+          "options": [
+            "CSMA",
+            "ALOHA",
+            "CSMA/CD",
+            "TDM"
+          ],
+          "answer": "TDM",
+          "explanation": "The correct answer is: TDM. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1238"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "In the sliding window mechanism, what type of acknowledgment is used by GBN (Go-Back-N ARQ protocol)?",
+          "options": [
+            "Cumulative confirmed",
+            "Confirm one by one",
+            "Select to confirm",
+            "Random Confirmation"
+          ],
+          "answer": "Cumulative confirmed",
+          "explanation": "The correct answer is: Cumulative confirmed. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2315"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the length of a MAC address in bits?",
+          "options": [
+            "64-bit",
+            "128-bit",
+            "48-bit",
+            "32-bit"
+          ],
+          "answer": "48-bit",
+          "explanation": "The correct answer is: 48-bit. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2316"
+        },
+        {
+          "type": "true-false",
+          "text": "The characteristic of a hub is that it has the ability to direct signal transmission.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1462"
+        },
+        {
+          "type": "true-false",
+          "text": "CSMA/CD is primarily used in Wide Area Network (WAN).",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1475"
+        },
+        {
+          "type": "true-false",
+          "text": "A switch is a device that cannot segment collision domains.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1491"
+        },
+        {
+          "type": "true-false",
+          "text": "A set of workstations connected by a switch forms a broadcast domain, but not a collision domain.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1492"
+        },
+        {
+          "type": "true-false",
+          "text": "In a local area network using Ethernet switches, multiple ports of the switch can transmit in parallel.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1500"
+        },
+        {
+          "type": "true-false",
+          "text": "Frame CRC checking is used to detect errors in a frame.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:2344"
+        },
+        {
+          "type": "short-answer",
+          "text": "Name the 3 service classes the Data Link Layer offers and explain the differences between the classes.",
+          "answer": "1.unconfirmed connectionless - no ACK, loss of data possible, no flow control, no connect or disconnect. 2.confirmed connectionless - with ACK, no loss of data (timeout and retransmit instead→ duplicates and sequence errors possible), no flow control, no connect or disconnect. 3.connection-oriented - no data loss, duplication or sequencing errors. Instead a 3 phased communication with connect and disconnect, and flow control",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:2.1",
+          "avgScore": 0.935,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Unconfirmed Connectionless Service: You send data without a steady connection and without any feedback if the data arrived and if it arrived correctly. Confirmed Connectionless Service: You do not use a steady connection between sender and receiver, but you get a feedback whenever data is received. Connection-Oriented Service: You use a steady connection between sender and receiver. Each transmission process consists of 3 phases, at first you establish a connection then you send the data and at the end you disconnect.",
+              "humanScore": 1,
+              "teacherFeedback": "The response answers the services' names and differences correctly.",
+              "sourceRef": "saf:DLL_2.1.45"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Unconfirmed connectionless: Transmission of isolated, independent data units. Confirmed connectionless: Receipt of data units needs to be acknowledged by receiver. Connection oriented: Transmission of data units is performed in free, pre-defined channels.",
+              "humanScore": 0.75,
+              "teacherFeedback": "The response answers the services' names and differences correctly. But there is no common theme between them, the first two services' difference is about acknowledgements and the third service's difference is about how a connection is established.",
+              "sourceRef": "saf:DLL_2.1.95"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "L1 Service Serves the function of the Transmittion of the Bit stream Limited Data rate Loss, insertion, changing of Bits Possible L2 Service Reliable data transfer May between more than 2 devives Connection by one physical cannel L3 Funkctions Data ist transmitted in Frames Includes Error detection and correction and Flow Control",
+              "humanScore": 0,
+              "teacherFeedback": "The response answers no parts of the question correctly. The correct class names are unconfirmed connection-less, confirmed connection-less and connection oriented.",
+              "sourceRef": "saf:DLL_2.1.9"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the difference between asynchronous and synchronous transmission mode in the Data Link Layer.",
+          "answer": "Asynchronous transmission: Every character a self-contained unit surrounded by a start bit and a stop bit, which is an easy and cheap pattern, but causes low transmission rates. Synchronous transmission: Several characters pooled to a continuous stream of data (frames), Frames defined by SYN or flag, higher complexity, but higher transmission rates. Requires synchronization between sender and receiver.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:2.2",
+          "avgScore": 0.979,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "The diffrence is that in an asynchronous transmission, each character is bound into a start and stop bit, while in a synchronous transmission several characters are encapsulated into bigger frames, that are described with flags or SYNs. The transmission rate of synchronous transmissions is higher.",
+              "humanScore": 1,
+              "teacherFeedback": "The response answers the differences correctly.",
+              "sourceRef": "saf:DLL_2.2.8"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Synchronous transmission uses the same clock on both the sender and receiver to synchronize the transmission of multiple bytes in a frame. Asynchronous transmission uses a flag at the front of a byte and end of a byte to synchronize the transmission of each byte.",
+              "humanScore": 0.75,
+              "teacherFeedback": "The response is partially correct as each character is bounded instead of each byte in asynchronous mode.",
+              "sourceRef": "saf:DLL_2.2.83"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "asynchronous: byte- and block-oriented synchronous: character-, count- and bit-oriented",
+              "humanScore": 0,
+              "teacherFeedback": "The differences mentioned in the response are incorrect. The correct difference is: In asynchronous transmission, every character unit is surrounded by a start bit and a stop bit. In synchronous transmission, several characters are pooled into a frame.",
+              "sourceRef": "saf:DLL_2.2.59"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What requirement has to be met so that you can use the piggybacking extension to the sliding window protocol?",
+          "answer": "Piggybacking only makes sense if there is a full-duplex or semi-duplex connection between sender and receiver i.e. two-way communication or Frames must contain additional field for acknowledgement.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:2.3",
+          "avgScore": 0.651,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "- you need a full-duplex connection - both sides have to be able to act as sender and receiver - the receiver needs some data to send back along with the acknowledgement",
+              "humanScore": 1,
+              "teacherFeedback": "The response answers the underlying requirement correctly. Apart from duplex communication other points also hold true but in absence of data, separate or explicit acknowledgment can also be sent by using a timeout timer.",
+              "sourceRef": "saf:DLL_2.3.82"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Frames may contain implicit ACKs so both sides have to send frames",
+              "humanScore": 0.5,
+              "teacherFeedback": "The response answers the requirement partially because for both sides to send frames, the channel needs to be duplex. Furthermore, in the absence of data for piggybacking, it is also possible to send separate acknowledgments.",
+              "sourceRef": "saf:DLL_2.3.63"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "The answer frames have to be able to contain data + ack and not only ack or only data. This way the ack can be delayed and sent along with data in one frame.",
+              "humanScore": 0,
+              "teacherFeedback": "The response does not answer the underlying requirement for piggybacking. The above point is related to how piggybacking's implementation works and not what is required for piggybacking to work.",
+              "sourceRef": "saf:DLL_2.3.19"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What happens to the \"collision domain diameter\" if you use CSMA / CD and increase the speed of a network by a factor of 10, eg from 10Mb / s to 100Mb / s (all else being equal)?",
+          "answer": "Diameter decreases by a factor of 10, e.g 300m to 30m.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:4.1",
+          "avgScore": 0.922,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "The \"collision domain diameter\" shrinks by the factor of the speed gain, when all other factors stay equal. So, the diameter shrinks to 1/10, when the network speed is increased by a factor of 10 (from 10Mb/s to 100Mb/s).",
+              "humanScore": 1,
+              "teacherFeedback": "The response is correct as it answers the change in the diameter scale accurately.",
+              "sourceRef": "saf:LM_4.1.44"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "The collision domain diameter is the distance between two locations/nodes. When increasing the speed the maximum distance between two locations has to shrink.",
+              "humanScore": 0.5,
+              "teacherFeedback": "The response explains what a collision domain diameter is and that it shrinks with increasing speed. That only partially answers the question as the magnitude of reduction is missing. The correct answer is that the diameter decreases by a factor of 10, for example, from 300m to 30m.",
+              "sourceRef": "saf:LM_4.1.81"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "since the smallest package is at least 64 bytes, the maximum collision domain diameter is calculated by the time it takes for the smallest package to travel at a certain speed. Thus, at 10 Mb/s = 1x10^7 bytes/s, 64/1x10^7 = 6.4x10^-6 s while on 100Mb/s, 64/100x10^7 = 6.4 x 10^-8 s. Thus the collision domain diameter is increased 100 times.",
+              "humanScore": 0,
+              "teacherFeedback": "The answer is incorrect as it states that the collision domain diameter increases 100 times, but for collisions to be detected, the diameter decreases by a factor of 10. For example, from 1000m to 100m.",
+              "sourceRef": "saf:LM_4.1.5"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "What is \"frame bursting\"? Also, give 1 advantage and disadvantage compared to the carrier extension.",
+          "answer": "Frame bursting reduces the overhead for transmitting small frames by concatenating a sequence of multiple frames in one single transmission, without ever releasing control of the channel. Advantage :it is more efficient than carrier extension as single frames not filled up with garbage. Disadvantage :need frames waiting for transmission or buffering and delay of frames",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:4.2",
+          "avgScore": 0.911,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Please explain the problem with \"Distributed Queue Dual Buses\" that was discussed in the lecture in 1-3 sentences.",
+          "answer": "Depending on your position in the bus station have a disadvantage/advantage when reserving transmission rights.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:4.3",
+          "avgScore": 0.875,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Depending on where a node is connected to the two busses at some spots it is more likely to be able to reserve a time slot and send something than at other spots. Making fairness the biggest problem of this solution for connecting subnetworks since the probability to be able to send depends on the position in the queue.",
+              "humanScore": 1,
+              "teacherFeedback": "The response correctly answers the question.",
+              "sourceRef": "saf:LM_4.3.45"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Distributed Queue Dual Buses has the problem of fairness. A station has to reserve on one bus and send on the other. In some situations stations have advantages and disadvantages. There is no fair allocation of the bandwidth between stations.",
+              "humanScore": 0.75,
+              "teacherFeedback": "The response answer is partially correct. It correctly identifies the problem in DQDB but does not explain why stations have an advantage/disadvantage while reserving transmission rights. The reservation depends on the distance between a station and the frame Generator or the Slave Frame Generator.",
+              "sourceRef": "saf:LM_4.3.55"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "It works with high-power in order to work very performant with a high amount of data. Problem is that it is not that good, when there is less data.",
+              "humanScore": 0,
+              "teacherFeedback": "The response is incorrect. There is a fairness issue with the distribution of transmission rights between stations that depends on the distance between a station and the Frame Generator or the Slave Frame Generator.",
+              "sourceRef": "saf:LM_4.3.87"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "Transparent bridges manage a bridge table for the forwarding process. Please describe what information the table holds and how it is modified during the backwards learning phase. How is the table used in the forwarding process and what is one benefit of that? Please answer the question in 2-5 sentences.",
+          "answer": "1.A mapping between destinations/stations (MACs) and outgoing LAN interfaces. 2.This table is initially empty and received packages are flooded on every line. When a bridge receives a frame (as the bridge runs in promiscuous mode it listens in on all the traffic arriving at its LAN links) with source address Q on LAN L, it adds the timestamped entry “Q can be reached over L” to the table and the next time a packet with destination Q arrives, it is forwarded on link L. The time-stamp is used to update or purge old entries. Therefore, it learns by observing the incoming traffic. 3.To do selective forwarding instead of flooding. 4.i)less duplication/unnecessary flooding is prevented. ii)less congestion. iii)better bandwidth usage than flooding.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:10.3",
+          "avgScore": 0.555,
+          "tests": []
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "slug": "internet",
+      "title": "Networks: Internet, Transport & SDN",
+      "subject": "Networking",
+      "description": "IP, IPv6, DHCP, routing, TCP/UDP, congestion control and SDN.",
+      "avgStudentScore": 0.687,
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "text": "What is the length of an IPv6 address in bits?",
+          "options": [
+            "64-bit",
+            "32-bit",
+            "128-bit",
+            "96-bit"
+          ],
+          "answer": "128-bit",
+          "explanation": "The correct answer is: 128-bit. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1274"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the function of NAT technology?",
+          "options": [
+            "Enhancing Network Reliability",
+            "Enhancing Network Security",
+            "Mitigate the consumption of IP addresses",
+            "Improve network performance"
+          ],
+          "answer": "Mitigate the consumption of IP addresses",
+          "explanation": "The correct answer is: Mitigate the consumption of IP addresses. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1275"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the function of the ARP protocol?",
+          "options": [
+            "Translate IP address to MAC address",
+            "Convert MAC address to IP address",
+            "Convert IP address to domain name",
+            "Translate domain names into IP addresses"
+          ],
+          "answer": "Translate IP address to MAC address",
+          "explanation": "The correct answer is: Translate IP address to MAC address. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1276"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the standard for measuring paths in the RIP protocol?",
+          "options": [
+            "Hop count",
+            "Packet size",
+            "Bandwidth",
+            "latency"
+          ],
+          "answer": "Hop count",
+          "explanation": "The correct answer is: Hop count. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1280"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "The most accurate description of the OSPF protocol is ___",
+          "options": [
+            "The OSPF protocol is only suitable for small-scale networks.",
+            "The OSPF protocol is an exterior gateway protocol used between autonomous systems.",
+            "The OSPF protocol calculates the optimal route based on the link-state method.",
+            "The OSPF protocol cannot dynamically change routes based on network communication conditions."
+          ],
+          "answer": "The OSPF protocol calculates the optimal route based on the link-state method.",
+          "explanation": "The correct answer is: The OSPF protocol calculates the optimal route based on the link-state method.. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1342"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What kind of service does the TCP protocol provide?",
+          "options": [
+            "Connectionless Unreliable Transmission",
+            "Connection-oriented unreliable transmission",
+            "Connectionless Reliable Transmission",
+            "Connection-oriented reliable transmission"
+          ],
+          "answer": "Connection-oriented reliable transmission",
+          "explanation": "The correct answer is: Connection-oriented reliable transmission. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1351"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "Which of the following well-known TCP port numbers is incorrect?",
+          "options": [
+            "FTP:24",
+            "TELNET:23",
+            "SMTP:25",
+            "HTTP:80"
+          ],
+          "answer": "FTP:24",
+          "explanation": "The correct answer is: FTP:24. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1375"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "In the TCP \"three-way handshake\" process, during the second \"handshake,\" the ___ flag bit is set to 1.",
+          "options": [
+            "ACK",
+            "SYN",
+            "SYN and ACK",
+            "ACK and RST"
+          ],
+          "answer": "SYN and ACK",
+          "explanation": "The correct answer is: SYN and ACK. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1391"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What does the DNS protocol resolve?",
+          "options": [
+            "Domain Name to IP Address",
+            "Port Number to Application Layer Protocol",
+            "Subnet Mask to Network ID",
+            "IP address to MAC address"
+          ],
+          "answer": "Domain Name to IP Address",
+          "explanation": "The correct answer is: Domain Name to IP Address. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1409"
+        },
+        {
+          "type": "multiple-choice",
+          "text": "What is the port number for the DHCP protocol?",
+          "options": [
+            "53",
+            "67",
+            "80",
+            "21"
+          ],
+          "answer": "67",
+          "explanation": "The correct answer is: 67. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1415"
+        },
+        {
+          "type": "true-false",
+          "text": "An IPv4 address has 32 bits.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1512"
+        },
+        {
+          "type": "true-false",
+          "text": "The establishment phase of a TCP connection is completed through a two-way handshake.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1536"
+        },
+        {
+          "type": "true-false",
+          "text": "One of the characteristics of the UDP protocol is that it provides reliable transmission.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1537"
+        },
+        {
+          "type": "true-false",
+          "text": "The function of the DHCP protocol is to perform routing selection.",
+          "answer": "False",
+          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1543"
+        },
+        {
+          "type": "true-false",
+          "text": "The transport layer protocol used by the DNS protocol is UDP.",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1545"
+        },
+        {
+          "type": "true-false",
+          "text": "The DHCP protocol is primarily used to assign IP addresses to users within a local area network (LAN).",
+          "answer": "True",
+          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "source": "csbench",
+          "sourceRef": "csbench:1547"
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the objectives of IPv6? Please state at least 4 objectives.",
+          "answer": "To support billions of end-systems. To reduce routing tables. To simplify protocol processing with Simplified header. To increase security. To support real time data traffic (quality of service). Flow label, traffic class. To provide multicasting. To support mobility (roaming). To be open for change (future): extension headers for additional change incorporation. To coexistence with existing protocols.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:6.1",
+          "avgScore": 0.914,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What are extension headers in IPv6 and where are they located in a packet? What is the main advantage of extension headers compared to IPv4?",
+          "answer": "Extension headers are used to extend the fixed IPv6 header with additional, optional network layer information. If present, they are located between the fixed header/main header and payload/upper-layer header/ transport-layer header. Main advantage: One of the following advantages are considered fully correct: 1. It allows the appending of new options without changing the header. 2. IPv6 packets with optional headers are typically processed faster/simpler by intermediate devices as most of the options are ignored (except “Hop-by-Hop Extension”) while they are processed by all routers in IPv4 unless ordered otherwise.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:6.2",
+          "avgScore": 0.734,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What is the “Dynamic Host Configuration Protocol (DHCP)”? What is it used for?",
+          "answer": "The Dynamic Host Configuration Protocol (DHCP) is a network management protocol used in Internet Protocol (IP) networks, whereby a DHCP server dynamically assigns an IP address and other network configuration parameters to each device on the network. Further, DHCP has largely replaced RARP (and BOOTP) Uses of DHCP are: Simplifies installation and configuration of end systems. Allows for manual and automatic IP address assignment. May provide additional configuration information (DNS server, netmask, default router, etc.)",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:6.3",
+          "avgScore": 0.708,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "WHAT are the challenges of Mobile Routing compared to routing in fixed and wired networks? Please NAME and DESCRIBE two challenges.",
+          "answer": "Possible Challenges: 1.Adaptation: The network has to handle the dynamic positioning of the nodes/topology changes. Additionally, nodes can leave or join the network anywhere (within signal range) at any time. 2.Security: Interception of packets or injection of faulty packages is easily possible in wireless networks. This may necessitate encryption and authentication. 3.Medium Access Control: Wireless networks feature new possibilities for inference and collisions of the transmitted signals. See the following correct example challenges: i)Hidden Terminal: Nodes’ transmissions may collide at other nodes without them noticing, because they are out of detection range of each other (A and C in this example) and therefore sense the medium to be free even though there is an overlap of the transmission ranges. ii)Exposed Terminal: Nodes (C in this example) may not realize they could send collision-free, because a node in their detection range (B) is sending and they, therefore, detect the medium as busy, but the sending node (B) is out of the detection range of the destination node (D) so that no collision would occur. iii)Near and Far Terminals: Signal strength decreases proportionally to the square of distance, so closer nodes may drown out the weaker signals of nodes farther away. 4.Quality of Service (QoS): Due to the rapidly changing network topology, imprecise network information, and resource constraints of participating nodes, it is challenging to provide the desired QoS. Additionally, signal quality may also decline due to noise and occlusion. 5.Scalability: Since it is not possible to know the number of participating nodes beforehand, it is vital that routing protocols, etc. are capable of dealing with increasing network sizes and workloads. 6.Heterogeneity: Nodes may have different capabilities, responsibilities, and constraints, e.g. processing capacity, transmission ranges 7.Dependability: Providing consistent, performant, and reliable routing behavior that higher-level services can trust is challenging in such a dynamic environment. 8.Power Consumption: As most mobile devices are battery-powered, power consumption becomes an important optimization factor in routing, etc.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:8.1",
+          "avgScore": 0.753,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Hidden Terminals: When two nodes have a distance between them, so they can't reach each other, but send simultaneously data to a third node, its called Hidden Terminal. We have 3 Nodes A,B,C. A and C can't hear each other and the transmission by nodes A and C can collide at B, but A and C are hidden from each other. Near and Far Terminals: The signal strength decreases proportionally to the square of distance. So if we have 3 Nodes A,B,C. The stronger signal of B drowns out the weaker signal of A. So C isn't able to receive A.",
+              "humanScore": 1,
+              "teacherFeedback": "The response correctly explains two challenges of mobile routing.",
+              "sourceRef": "saf:MM_8.1.30"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "1. Hidden terminals: For given nodes A, B and C, nodes A and C cannot hear each other if their transmissions collide at node B. In this way, nodes A and C remain hidden from each other. 2. Exposed terminals: For given nodes A, B, C and D, B sends to A and C wants to send to another terminal like D, but not A or B. C has to wait and signals a medium in use. But A is outside the radio range of C, therefore waiting is not necessary. In this way, C is now \"exposed\" to B.",
+              "humanScore": 0.875,
+              "teacherFeedback": "The response correctly states and describes the exposed terminal problem. But in the hidden terminal problem, not only the collision but also the transmission of the other sender remains undetected.",
+              "sourceRef": "saf:MM_8.1.59"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Transport Layer, in which it writes an error detection and correction also increases energy efficiency. Network Layer, in which it adapts routing protocols and multicast routing.",
+              "humanScore": 0,
+              "teacherFeedback": "The response doesn’t answer any challenges of mobile routing.",
+              "sourceRef": "saf:MM_8.1.5"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "WHAT is the purpose of Reverse Path Forwarding and Reverse Path Broadcast? HOW do they work?",
+          "answer": "Purpose: Both implement a more efficient kind (in terms of duplicate packets) of broadcasting than flooding / to minimize the number of duplicate packets in the network when broadcasting. Reverse Path Forwarding: Each node has a routing table stemming from unicast routing algorithms. When receiving a packet of sender S from neighbor N at node X, check the routing table and only forward the packet to all adjacent nodes (except for N) when you would send packets to S over N → the assumption is that the packet used the BEST route until now. Reverse Path Broadcast: Nodes monitor unicast traffic to learn which paths in the network they are a part of, that is node X knows that is on the best path between two nodes A and B if it receives unicast packets coming from A and going to B or visa versa. In other words, each node knows which spanning trees it is part of in the network. Reverse Path Broadcasting works identical to Reverse Path Forwarding with the exception that it only forwards packets on edges that are part of a spanning tree (again excluding the incoming line to N).",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:8.2",
+          "avgScore": 0.633,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "WHICH PROPERTY of spanning trees makes them appealing for broad- and multicasting? EXPLAIN how you can modify Link State Routing to construct a spanning tree for multicasting.",
+          "answer": "Property: There is a single unique path between every pair of nodes in the tree. Alternatively, you can say that spanning trees are subnets of a network that do not contain loops but contain all nodes. This means that no unnecessary duplicates are distributed in the network when forwarding packets using that tree structure. Spanning Tree with Link State Routing: Each intermediate system knows which multicast groups it belongs to, but initially doesn’t know which other IS belong to the groups. Therefore, you can add multicast group information to the link state packet and each node can construct multicast trees once the full network topology and group information are distributed in the whole network, as each node then has the complete state information stored locally (e.g. with Prim or Kruskal)",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:8.3",
+          "avgScore": 0.568,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "State at least 4 of the differences shown in the lecture between the UDP and TCP headers.",
+          "answer": "Possible Differences : The UPD header (8 bytes) is much shorter than the TCP header (20-60 bytes) The UDP header has a fixed length while the TCP header has a variable length Fields contained in the TCP header and not the UDP header : -Sequence number -Acknowledgment number -Reserved -Flags/Control bits -Advertised window -Urgent Pointer -Options + Padding if the options are UDP includes the packet length (data + header) while TCP has the header length/data offset (just header) field instead The sender port field is optional in UDP, while the source port in TCP is necessary to establish the connection",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:10.1",
+          "avgScore": 0.715,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "UDP header contains only the sender port, receiver port, packet length, checksum.TCP and UDP same headers have sender port, receiver port and checksum, more information than UDP, E.g. Sequence Number, Acknowledgment Number, HL/RESV/Flags, Advertised Window.",
+              "humanScore": 1,
+              "teacherFeedback": "The response correctly identifies four differences between TCP and UDP headers.",
+              "sourceRef": "saf:TC_10.1.48"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "TCP is connection-oriented, while UDP is a connectionless internet protocol. TCP is slower than UDP since TCP performs many functions while UDP only has limited functions. TCP header has 10 required fields with 20 bytes/160 bits in a total while, UDP only has 8 bytes divide into 4 required fields.",
+              "humanScore": 0.375,
+              "teacherFeedback": "The response additionally states differences between UDP and TCP, which is not required for this question. Only two differences between the UDP and TCP headers are noted, out of which one is partially correct, i.e. TCP length varies from 20 to 60 bytes and is not fixed as stated.",
+              "sourceRef": "saf:TC_10.1.5"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "TCP Header: 1.Reliable bidirectional in-order byte stream 2.Connections established and torn down 3.Multiplexing/ demultiplexing 4.Ports at both ends 5.End-to-end flow control 6.Congestion avoidance UDP 1.UDP is a simple transport protocol 2.Unreliable 3.Connectionless 4.Message-oriented 5. no flow control 6. no error control",
+              "humanScore": 0,
+              "teacherFeedback": "The question requirement is to identify differences between TCP and UDP headers instead of general differences.",
+              "sourceRef": "saf:TC_10.1.27"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "In the lecture you have learned about congestion control with TCP. Name the 2 phases of congestion control and explain how the Congestion Window (cwnd) and the Slow Start Threshold (ss_thresh) change in each phase (after initialization, where cwnd = 1 and ss_thresh = advertised window size) in 1-4 sentences .",
+          "answer": "Slow start (cwnd less than ss_thresh): In the slow start phase, cwnd is incremented by one every time a segment is acknowledged. This results in an exponential growth as cwnd is essentially doubled after each Round Trip Time (RTT). This is done until either a packet is lost or ss_thresh is reached. When cwnd >= ss_thresh, the congestion avoidance phase is entered. After a packet is lost / congestion the following adaption is made in both phases: ss_thresh = cwnd / 2. Then cwnd is reset to 1. Congestion Avoidance (cwnd >= ss_thresh):: In the congestion avoidance phase, cwnd is incremented more slowly. There are different incrementation strategies, but they usually grow linearly, e.g. only increment cwnd by 1 after all sent segments have been acknowledged. This is done until a packet is lost. Typically, this means that cwnd less than ss_thresh and the slow start phase is entered again. After a packet is lost / congestion the following adaption is made in both phases: ss_thresh = cwnd / 2. Then cwnd is reset to 1.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:10.2",
+          "avgScore": 0.579,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Software-defined Networking (SDN) introduces separate control and data planes to manage network flows. Please explain the responsibilities of each plane in 1-2 sentences. Further, name two tasks the SDN controller takes care of.",
+          "answer": "Control Plane: The control plane is logically centralized, but can be physically distributed (multiple coordinating control servers for higher availability and scalability). One of the following responsibilities should be given: ● decides the route for the packet/data ○ Control servers manage the network graph, define routes, and update the flow tables of connected switches. ● handles unprocessed packets coming in from the data plane Data plane: Responsible for packet forwarding. Individual switches just execute actions according to their flow tables decided upon by the control plane. The following are the tasks taken care of by the controller: ● Configuration of forwarding tables ● Injecting packets ● Events from switch (packet-in) ● Collection/Monitoring of traffic statistics ● Discovery of topology ● Inventorying what devices are within the network and the capabilities of each device ● Interfaces with control logic (control “application”) via the northbound interface(s) ● Implements a southbound interface to interact with the data plane. ● Implements the control plane.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:11.1",
+          "avgScore": 0.714,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "What are the benefits and drawbacks of SDN compared to traditional networking,where each switch/router has to manage forwarding and routing on its own? Describe two benefits and two drawbacks in 1-2 sentences each.",
+          "answer": "Benefits: ● Reduced complexity of the switches: They only have to act according to their flow tables and do not have to make any local routing decisions. ● Due to centralized routing, the routing can converge way faster to a global optimum than with decentralized routing because of a global view ● Better Integration of application and network provides a better global view of the system. ● Increased flexibility : 1. We can update the routing logic on the fly, routers/switches are not limited to hard-coded routing algorithms anymore (Note: this is also possible with programmable switches). 2. API to “program” the network: Software (application) “defines” the network 3. High-level programming languages for implementation of logic and making use of powerful integrated development environments. Note: In case the reasoning/example sufficiently explains the benefit, naming like reduced complexity, increased flexibility can be omitted and response can still be granted 0.25 for each benefit. Drawbacks: ● High complexity of the control servers: They have to make all the routing decisions for the (sub)network and can therefore be a bottleneck. ● Centralized routing in distributed systems in general: The routing completely depends on the control server(s). To achieve better availability and fault tolerance, the number of control servers can be increased. However, this can lead to synchronization and consistency issues. → CAP problem (consistency, availability, partition tolerance) ● New technology adoption challenges: ● Switching to SDN from traditional networking. ● Training personnel on SDN. All these will cost depending on the reconfiguration level but then for the long term, it depends upon the ROI. ● Security-related concerns : ○ Lack of hardware security: eliminating the use of the physical routers and switches, one also loses the security that comes with it.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:11.2",
+          "avgScore": 0.669,
+          "tests": []
+        },
+        {
+          "type": "short-answer",
+          "text": "Name the two modes of control plane distribution and name one downside for each of them.",
+          "answer": "Two modes of physical distribution of control plane and associated drawbacks are: Replication ● Issue of scalability ● More resources, more cost ● Wastage of resources as the replicated node is on standby and no actual load distribution occurs. ● The problem to keep the data consistent in the replicated node is hard and complex. Partitioning ● Raises issues similar to P2P networks ● Knowledge about neighborhood ● Coordination and consistency ● Lower availability",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:11.3",
+          "avgScore": 0.701,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "Control plane distribution can be done by performing replication or partitioning. With replication, all requests to the control plane are still served by only one controller, which can be a scalability issue. With partitioning, there has to be performed more complex coordination between the parts of the control plane.",
+              "humanScore": 1,
+              "teacherFeedback": "The response correctly identifies the two modes and their drawbacks.",
+              "sourceRef": "saf:SDN_11.3.2"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Replication with a hot standby may have consistency issues due to synchronization between both API nodes/clusters. Partitioning doesn't has consistency issues, but suffers availability problems, since not every node/cluster has all data available. This leads to higher latency for API calls.",
+              "humanScore": 0.875,
+              "teacherFeedback": "Partitioning mode also needs to take care of consistency, namely that the data remains consistent with the neighbouring controllers. Apart from that, the response is correct.",
+              "sourceRef": "saf:SDN_11.3.32"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Reactive Routing: A lot of requests will be made to the controller (and control network), because of every unknown destination will result in a controller request. Proactive Routing: Flow tables in switches/routers may be very big, while the size is limited this can result in problems.",
+              "humanScore": 0,
+              "teacherFeedback": "The response is not related to the question. The two modes are replication and partitioning.",
+              "sourceRef": "saf:SDN_11.3.8"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "In an SDN, switches maintain a pipeline of flow tables and a meter table. Summarize their respective functions in one sentence each.",
+          "answer": "Meter table: collects flow statistics or contains meter entry per flow (0.25) which is taken into account by the controller for management of the network like QoS operation(rate-limiting being one of them). Flow pipeline: consists of flow tables that contain “rules” or fields (0.25) for packet forwarding(0.25) /actions to be taken on the packets or in other words it implements the routing logic in the switch",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:11.4",
+          "avgScore": 0.635,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "The flow tables inside the pipeline contain multiple different matching rules to decide if a packet should be dropped or where it should be forwarded to at the end of the pipeline. The meter table collects data on the rate of packets coming through the switch and may dynamically impose QoS operations such as rate-limiting.",
+              "humanScore": 1,
+              "teacherFeedback": "The response correctly answers the functionality of both types of tables. Note that the actions performed in the flow table are not limited to the stated actions.",
+              "sourceRef": "saf:SDN_11.4.16"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "Functions of flow table: makes decision of modification and forwarding of packet. Functions of meter table: used for statistics. It could measure and control the rate of packets that correspondent to it.",
+              "humanScore": 0.75,
+              "teacherFeedback": "In the flow table's description, how the modification and forwarding decisions are made, i.e. by comparing packets with the flow table entries or rules, is not mentioned. Apart from that, the response is correct.",
+              "sourceRef": "saf:SDN_11.4.31"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "typically multi-layer switches: forwarding based on layer 2-4 headers hardware switches: hardware support for fast matching software switches: connecting of multiple virtual machines to physical interface of host hybrid switches: implementation of SDN and standard L2/L3 forwarding",
+              "humanScore": 0,
+              "teacherFeedback": "The question asked for the different types of table functionality, not about different types of switches.",
+              "sourceRef": "saf:SDN_11.4.59"
+            }
+          ]
+        },
+        {
+          "type": "short-answer",
+          "text": "To model the packet arrivals as a poisson process, we assumed that the arrivals for each time interval Δt are independent. Does this assumption hold for real INTERNET traffic? Explain your answer in 2-5 sentences.",
+          "answer": "No. Real internet traffic often comes in bursts. Therefore, arrivals are not independent because the probability of an arrival happening at a node is influenced by previous arrivals at the node. For example, on-demand video streams selectively load the next video segments when needed. This means the actual network utilization depends on the current playback state on the client-side. The packet arrivals are not independent, as it is likely that there is a low utilization directly after the next segments have been loaded.",
+          "explanation": "Reference answer from the SAF dataset (TU Darmstadt communication networks course).",
+          "source": "saf",
+          "sourceRef": "saf:12.3",
+          "avgScore": 0.607,
+          "tests": [
+            {
+              "label": "correct",
+              "studentAnswer": "The assumption doesn't fit real internet traffic perfectly, because in real traffic, there often is a continuous flow of data, when transmitting a file. If a file is for example split into 3 packets and transmitted over a network, then these 3 packets will arrive relatively close to each other in comparison to the packets of another transfer. So within a transmission, delta t is usually a lot lower than between different transmissions, which means the delta t's are not really independent.",
+              "humanScore": 1,
+              "teacherFeedback": "The response is correct as it correctly associates the probability of a packet arrival happening at a node with previous arrivals at the node.",
+              "sourceRef": "saf:PE_12.3.75"
+            },
+            {
+              "label": "partial",
+              "studentAnswer": "No, it does not hold the assumption realistically. The poisson process implies that for every interval delta t there is a propability wich states if a packet was received or not. But for example, if we are watching a video stream, then we are watching it consecutively and hence, we have multiple delta t´s where packets are arriving.",
+              "humanScore": 0.75,
+              "teacherFeedback": "The response points out that packets are received continuously while streaming, but in reality, they are received in bursts. Apart from that, the response is correct.",
+              "sourceRef": "saf:PE_12.3.19"
+            },
+            {
+              "label": "incorrect",
+              "studentAnswer": "Yes. Because Internet traffic can be also modeled as a sequence of arrivals of discrete entities, such as packets, cells, etc. Mathematically, this leads to the usage of two equivalent representations: counting processes and interarrival time processes.",
+              "humanScore": 0,
+              "teacherFeedback": "The correct answer is \"No\". In real internet, the arrival of the packet at a node is affected by previous arrivals.",
+              "sourceRef": "saf:PE_12.3.68"
+            }
+          ]
+        }
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}
