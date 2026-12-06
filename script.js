@@ -55,6 +55,11 @@ function el(tag, props = {}, ...kids) {
   return n;
 }
 
+/* removes the ` marks that come with some questions */
+function clean(text) {
+  return String(text).replaceAll("`", "");
+}
+
 /* ----- Icons (Google Material Symbols) ----- */
 const ICONS = { 1: "code", 2: "database", 3: "security" };
 
@@ -112,7 +117,7 @@ function renderQuestion() {
 
   card.append(
     el("span", { class: "chip qtype" }, TYPE_LABEL[q.type]),
-    el("h3", {}, `${index + 1}. ${q.text}`)
+    el("h3", {}, `${index + 1}. ${clean(q.text)}`)
   );
 
   if (q.type === "short-answer") {
@@ -126,7 +131,7 @@ function renderQuestion() {
       const input = el("input", { type: "radio", name: `q${q.id}`, value: opt });
       input.checked = answers[q.id] === opt;
       input.addEventListener("change", () => { setAnswer(q.id, opt); updateChrome(); });
-      wrap.append(el("label", { class: "option" }, input, el("span", { class: "key" }, String.fromCharCode(65 + i)), el("span", {}, opt)));
+      wrap.append(el("label", { class: "option" }, input, el("span", { class: "key" }, String.fromCharCode(65 + i)), el("span", {}, clean(opt))));
     });
     card.append(wrap);
   }
@@ -207,12 +212,12 @@ function renderResults({ score, total, results, feedback, aiFeedbackAvailable })
     const status = !r.answered ? "skipped" : r.correct ? "right" : "wrong";
     const label = !r.answered ? "Unanswered" : r.correct ? "Correct" : "Incorrect";
     const dl = el("dl", {},
-      el("dt", {}, "Your answer"), el("dd", {}, r.yourAnswer ?? "—"));
-    if (!r.correct) dl.append(el("dt", {}, "Correct answer"), el("dd", {}, r.correctAnswer));
+      el("dt", {}, "Your answer"), el("dd", {}, clean(r.yourAnswer ?? "—")));
+    if (!r.correct) dl.append(el("dt", {}, "Correct answer"), el("dd", {}, clean(r.correctAnswer)));
     list.append(el("article", { class: `result-item ${status}` },
-      el("h4", {}, `${i + 1}. ${r.text}`, el("span", { class: "tag" }, label)),
+      el("h4", {}, `${i + 1}. ${clean(r.text)}`, el("span", { class: "tag" }, label)),
       dl,
-      el("p", { class: "why" }, r.explanation)));
+      el("p", { class: "why" }, clean(r.explanation))));
   });
   show("results");
 }

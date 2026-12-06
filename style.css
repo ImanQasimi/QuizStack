@@ -831,3 +831,49 @@ h1 {
 #next-btn.submit {
   background-color: var(--success);
 }
+
+/* title and icon */
+#quiz-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* answer rows */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.option .key {
+  margin: 0;
+}
+
+.option input {
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+.option:has(input:checked) {
+  border-color: var(--primary);
+  background-color: #0e3a47;
+}
+
+/* question numbers: 15 per row */
+.qnav {
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  gap: 8px;
+}
+
+.qdot {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .qnav {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
