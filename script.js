@@ -55,6 +55,17 @@ function el(tag, props = {}, ...kids) {
   return n;
 }
 
+/* ----- Icons (Google Material Symbols) ----- */
+const ICONS = { 1: "code", 2: "database", 3: "security" };
+
+function quizIcon(id) {
+  return el("span", { class: "material-symbols-outlined quiz-icon", "aria-hidden": "true" }, ICONS[id] || "menu_book");
+}
+
+function icon(name) {
+  return el("span", { class: "material-symbols-outlined", "aria-hidden": "true" }, name);
+}
+
 /* ----- Home ----- */
 async function loadHome() {
   clearError(); show("home"); setLoading(true, "Loading quizzes…");
@@ -73,9 +84,9 @@ function renderHome() {
         el("div", { class: "meta" },
           el("span", { class: `chip ${q.difficulty}` }, q.difficulty),
           el("span", { class: "chip" }, `${q.questionCount} questions`)),
-        el("h3", {}, q.title),
+        el("h3", {}, quizIcon(q.id), q.title),
         el("p", {}, q.description),
-        el("button", { class: "btn", type: "button", onclick: () => startQuiz(q.id) }, "Start quiz →"))
+        el("button", { class: "btn", type: "button", onclick: () => startQuiz(q.id) }, "Start quiz ", icon("arrow_forward")))
     );
   });
 }
@@ -86,7 +97,7 @@ async function startQuiz(id) {
   try {
     state.quiz = await apiGetQuiz(id);
     state.answers = {}; state.index = 0;
-    $("#quiz-title").textContent = state.quiz.title;
+    $("#quiz-title").replaceChildren(quizIcon(id), state.quiz.title);
     $("#quiz-subject").textContent = state.quiz.subject;
     show("quiz"); renderQuestion();
   } catch (e) { showError(e.message, () => startQuiz(id)); }
@@ -99,15 +110,10 @@ function renderQuestion() {
   const total = quiz.questions.length;
   const card = $("#question-card"); card.replaceChildren();
 
-  const difficulty = (q.difficulty || "unknown").toLowerCase();
-
-card.append(
-  el("div", { class: "question-top" },
+  card.append(
     el("span", { class: "chip qtype" }, TYPE_LABEL[q.type]),
-    el("span", { class: `chip ${difficulty}` }, difficulty)
-  ),
-  el("h3", {}, `${index + 1}. ${q.text}`)
-);
+    el("h3", {}, `${index + 1}. ${q.text}`)
+  );
 
   if (q.type === "short-answer") {
     const input = el("input", { class: "short-answer", type: "text", placeholder: "Type your answer…", autocomplete: "off", "aria-label": "Your answer" });
@@ -146,7 +152,9 @@ function updateChrome() {
   });
 
   $("#prev-btn").disabled = index === 0;
-  $("#next-btn").textContent = index === total - 1 ? "Submit quiz ✓" : "Next →";
+  const isLast = index === total - 1;
+  $("#next-btn").replaceChildren(isLast ? "Submit quiz " : "Next ", icon(isLast ? "check" : "arrow_forward"));
+  $("#next-btn").classList.toggle("submit", isLast);
 }
 
 async function onNext() {
@@ -178,7 +186,7 @@ function renderResults({ score, total, results, feedback, aiFeedbackAvailable })
   ring.style.setProperty("--pct", pct);
   $("#score-pct").textContent = `${pct}%`;
   $("#score-frac").textContent = `${score} / ${total} correct`;
-  $("#results-title").textContent = state.quiz.title;
+  $("#results-title").replaceChildren(quizIcon(state.quiz.id), state.quiz.title);
   $("#results-summary").textContent = pct >= 70 ? "Nice work!" : "Keep going, you're learning.";
 
   const ai = $("#ai-feedback");

@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quiz Stack</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- Header -->
   <header class="topbar">
-    <a href="#" class="brand" id="brand">QuizStack</a>
-
+    <a href="#" class="brand" id="brand"><span class="material-symbols-outlined" aria-hidden="true">school</span> QuizStack</a>
   </header>
 
   <!-- Error message -->
@@ -24,7 +24,7 @@
 
     <!-- Home page -->
     <section id="view-home" class="view">
-      <h1>Quizzes</h1>
+      <h1> Quizzes</h1>
       <p>After you submit, you'll see your score and what to review.</p>
       <div id="quiz-grid"></div>
     </section>
@@ -36,7 +36,7 @@
           <p id="quiz-subject"></p>
           <h2 id="quiz-title"></h2>
         </div>
-        <button class="btn btn-ghost" id="quit-btn" type="button">Exit quiz</button>
+        <button class="btn btn-ghost" id="quit-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">close</span> Exit quiz</button>
       </div>
 
       <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
@@ -47,7 +47,7 @@
       <div class="qnav" id="qnav"></div>
 
       <div class="actions">
-        <button class="btn btn-ghost" id="prev-btn" type="button">← Previous</button>
+        <button class="btn btn-ghost" id="prev-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Previous</button>
         <button class="btn" id="next-btn" type="button">Next</button>
       </div>
     </section>
@@ -65,18 +65,18 @@
           <h2 id="results-title"></h2>
           <p id="results-summary"></p>
           <div class="actions left">
-            <button class="btn" id="retake-btn" type="button">Retake quiz</button>
-            <button class="btn btn-ghost" id="home-btn" type="button">All quizzes</button>
+            <button class="btn" id="retake-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">refresh</span> Retake quiz</button>
+            <button class="btn btn-ghost" id="home-btn" type="button"><span class="material-symbols-outlined" aria-hidden="true">home</span> All quizzes</button>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>AI feedback</h3>
+        <h3><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span> AI feedback</h3>
         <div id="ai-feedback"></div>
       </div>
 
-      <h3>Question breakdown</h3>
+      <h3><span class="material-symbols-outlined" aria-hidden="true">checklist</span> Question breakdown</h3>
       <div id="breakdown"></div>
     </section>
   </main>
@@ -100,7 +100,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <span>ITEC 4020 - Team QuizStack - Adonias Berhanu, Iqra Inam & Iman Qasimi</span>
+    <span>ITEC 4020 - Team QuizStack - Adonias Berhanu, Iqra Inam &amp; Iman Qasimi</span>
     <label hidden>
       <input type="checkbox" id="sim-error">
       Mock: simulate server error
