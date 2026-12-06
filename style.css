@@ -737,3 +737,51 @@ body {
 .quiz-title .material-symbols-outlined{
   padding-right: 10px;
 }
+
+/* title with icon */
+.quiz-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  margin: 18px 0 10px;
+}
+
+.material-symbols-outlined.quiz-icon {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 9px;
+  font-size: 24px;
+  color: var(--primary);
+  background-color: var(--surface-light);
+  border-radius: 10px;
+}
+
+/* tighter text */
+.quiz-card p {
+  margin: 0 0 22px;
+}
+
+.quiz-card {
+  min-height: 0;
+}
+
+/* line up the top row */
+.quiz-card .meta {
+  align-items: center;
+}
+
+.quiz-card .meta .chip {
+  margin: 0;
+}
+
+/* hide the repeated pill */
+.quiz-card .chip.mixed {
+  display: none;
+}
+
+/* easier-to-read heading */
+#view-home > h1,
+#view-home > p {
+  text-shadow: 0 2px 8px #000;
+}
