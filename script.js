@@ -99,10 +99,15 @@ function renderQuestion() {
   const total = quiz.questions.length;
   const card = $("#question-card"); card.replaceChildren();
 
-  card.append(
+  const difficulty = (q.difficulty || "unknown").toLowerCase();
+
+card.append(
+  el("div", { class: "question-top" },
     el("span", { class: "chip qtype" }, TYPE_LABEL[q.type]),
-    el("h3", {}, `${index + 1}. ${q.text}`)
-  );
+    el("span", { class: `chip ${difficulty}` }, difficulty)
+  ),
+  el("h3", {}, `${index + 1}. ${q.text}`)
+);
 
   if (q.type === "short-answer") {
     const input = el("input", { class: "short-answer", type: "text", placeholder: "Type your answer…", autocomplete: "off", "aria-label": "Your answer" });

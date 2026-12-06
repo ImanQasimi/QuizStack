@@ -19,7 +19,7 @@ CREATE TABLE quizzes (
   id          INT AUTO_INCREMENT PRIMARY KEY,
   title       VARCHAR(150) NOT NULL,
   subject     VARCHAR(100) NOT NULL,
-  difficulty  ENUM('easy', 'medium', 'hard') NOT NULL,
+  difficulty ENUM('easy', 'medium', 'hard', 'mixed') NOT NULL,
   description VARCHAR(255) NOT NULL
 );
 
@@ -30,12 +30,13 @@ CREATE TABLE questions (
   id          INT AUTO_INCREMENT PRIMARY KEY,
   quiz_id     INT NOT NULL,
   position    INT NOT NULL,
+  difficulty  ENUM('easy', 'medium', 'hard') NOT NULL,
   type        ENUM('multiple-choice', 'true-false', 'short-answer') NOT NULL,
   text        TEXT NOT NULL,
   answer      TEXT NOT NULL,
   explanation TEXT NOT NULL,
-  source      VARCHAR(50)  NOT NULL,   -- 'codeprep' or 'cysecqa'
-  source_ref  VARCHAR(120) NULL,       -- id/row in the original dataset
+  source      VARCHAR(50) NOT NULL,
+  source_ref  VARCHAR(120) NULL,
   FOREIGN KEY (quiz_id) REFERENCES quizzes(id) ON DELETE CASCADE,
   UNIQUE KEY uq_quiz_position (quiz_id, position)
 );

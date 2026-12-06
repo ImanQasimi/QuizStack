@@ -89,9 +89,21 @@ app.get("/api/quizzes/:id", async (req, res) => {
     if (!quiz) return res.status(404).json({ error: "Quiz not found." });
 
     const { questions, ...details } = quiz;
+    
+    // Delete the console.logs now that we found the bug
+    // console.log("RAW REPO FIRST QUESTION:", JSON.stringify(quiz.questions[0], null, 2));
+    // console.log("SERVER QUESTIONS:", JSON.stringify(questions[0], null, 2));
+
     res.json({
         ...details,
-        questions: questions.map(({ answer, explanation, ...question }) => question),
+        questions: questions.map((q) => ({
+            id: q.id,
+            type: q.type,
+            difficulty: q.difficulty, // <--- Explicitly include difficulty
+            text: q.text,
+            options: q.options
+            // We intentionally omit q.answer and q.explanation here
+        })),
     });
 });
 

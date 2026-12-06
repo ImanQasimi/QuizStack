@@ -26,7 +26,7 @@ async function getQuiz(id) {
     if (quizzes.length === 0) return null;
 
     const [questions] = await pool.query(
-        `SELECT id, type, text, answer, explanation
+        `SELECT id, type, difficulty, text, answer, explanation
          FROM questions WHERE quiz_id = ? ORDER BY position`,
         [id]
     );
@@ -48,7 +48,7 @@ async function getQuiz(id) {
     return {
         ...quizzes[0],
         questions: questions.map((q) => {
-            const question = { id: q.id, type: q.type, text: q.text, answer: q.answer, explanation: q.explanation };
+            const question = { id: q.id, type: q.type, difficulty: q.difficulty, text: q.text, answer: q.answer, explanation: q.explanation };
             if (q.type === "short-answer") question.answer = [q.answer];
             else question.options = optionsByQuestion.get(q.id) || [];
             return question;
