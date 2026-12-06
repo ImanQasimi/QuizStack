@@ -210,7 +210,7 @@ function readCsBench(id, expectedFormat) {
         const answer = row.Answer ? "True" : "False";
         return {
             type: "true-false", text: tidyQuestion(row.Question), answer,
-            explanation: `This statement is ${answer.toLowerCase()}. (Question from CS-Bench.)`,
+            explanation: `This statement is ${answer.toLowerCase()}.`,
             source: "csbench", sourceRef: `csbench:${id}`,
         };
     }
@@ -219,7 +219,7 @@ function readCsBench(id, expectedFormat) {
         type: "multiple-choice", text: tidyQuestion(row.Question),
         options: seededShuffle(["A", "B", "C", "D"].map((letter) => clean(row[letter])), id),
         answer: correct,
-        explanation: `The correct answer is: ${correct}. (Question from CS-Bench.)`,
+        explanation: `The correct answer is: ${correct}.`,
         source: "csbench", sourceRef: `csbench:${id}`,
     };
 }

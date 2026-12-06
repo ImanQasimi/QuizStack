@@ -19,11 +19,11 @@ async function apiGetQuiz(id) {
   return apiRequest(`/api/quizzes/${id}`);
 }
 
-async function apiSubmit(id, answers) {
+async function apiSubmit(id, answers, questionIds) {
   return apiRequest(`/api/quizzes/${id}/submit`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ answers }),
+    body: JSON.stringify({ answers, questionIds }),
   });
 }
 
@@ -185,7 +185,7 @@ async function onNext() {
 async function submit() {
   clearError(); setLoading(true, "Scoring your answers and writing feedback…");
   try {
-    const res = await apiSubmit(state.quiz.id, state.answers);
+    const res = await apiSubmit(state.quiz.id, state.answers, state.quiz.questions.map((question) => question.id));
     renderResults(res);
   } catch (e) { showError(e.message, submit); }
   finally { setLoading(false); }
@@ -198,14 +198,14 @@ function renderResults({ score, total, results, feedback, aiFeedbackAvailable })
   ring.className = "score-ring" + (pct < 40 ? " low" : pct < 70 ? " mid" : "");
   ring.style.setProperty("--pct", pct);
   $("#score-pct").textContent = `${pct}%`;
-  $("#score-frac").textContent = `${score} / ${total} correct`;
+  $("#score-frac").textContent = `${score} / ${total} points`;
   $("#results-title").replaceChildren(quizIcon(state.quiz.id), state.quiz.title);
   $("#results-summary").textContent = pct >= 70 ? "Nice work!" : "Keep going, you're learning.";
 
   const ai = $("#ai-feedback");
   ai.replaceChildren(el("p", {}, feedback.summary));
   if (!aiFeedbackAvailable) {
-    ai.append(el("p", { class: "muted" }, "AI feedback is unavailable; short answers used exact-match grading."));
+    ai.append(el("p", { class: "muted" }, "AI-written feedback is unavailable."));
   }
   if (feedback.strengths?.length) {
     ai.append(el("h4", {}, "Strengths"), el("ul", {}, feedback.strengths.map((item) => el("li", {}, item))));
@@ -217,15 +217,15 @@ function renderResults({ score, total, results, feedback, aiFeedbackAvailable })
 
   const list = $("#breakdown"); list.replaceChildren();
   results.forEach((r, i) => {
-    const status = !r.answered ? "skipped" : r.correct ? "right" : "wrong";
-    const label = !r.answered ? "Unanswered" : r.correct ? "Correct" : "Incorrect";
+    const status = !r.answered ? "skipped" : r.label === "partial" ? "partial" : r.correct ? "right" : "wrong";
+    const label = !r.answered ? "Unanswered" : r.label === "partial" ? "Partially correct" : r.correct ? "Correct" : "Incorrect";
     const dl = el("dl", {},
       el("dt", {}, "Your answer"), el("dd", {}, clean(r.yourAnswer ?? "—")));
-    if (!r.correct) dl.append(el("dt", {}, "Correct answer"), el("dd", {}, clean(r.correctAnswer)));
+    if (r.label !== "correct") dl.append(el("dt", {}, "Correct answer"), el("dd", {}, clean(r.correctAnswer)));
     list.append(el("article", { class: `result-item ${status}` },
       el("h4", {}, `${i + 1}. ${clean(r.text)}`, el("span", { class: "tag" }, label)),
       dl,
-      el("p", { class: "why" }, clean(r.explanation))));
+      el("p", { class: r.type === "short-answer" ? "why answer-feedback" : "why" }, clean(r.explanation))));
   });
   show("results");
 }

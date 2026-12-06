@@ -477,6 +477,10 @@ p {
   border-left-color: var(--danger);
 }
 
+.result-item.partial {
+  border-left-color: #fbbf24;
+}
+
 .result-item dl {
   margin: 15px 0;
 }
@@ -506,6 +510,11 @@ p {
 .result-item.wrong dd:nth-of-type(1) {
   background-color: #48252d;
   border-color: #8b3947;
+}
+
+.result-item.partial dd:nth-of-type(1) {
+  background-color: #453719;
+  border-color: #8a6a1e;
 }
 
 .result-item.skipped dd:nth-of-type(1) {
@@ -540,6 +549,11 @@ p {
   color: #ff929b;
 }
 
+.result-item.partial .tag {
+  background-color: #453719;
+  color: #fcd34d;
+}
+
 .result-item.skipped .tag {
   background-color: #1e3a52;
   color: #c3d0e2;
@@ -564,6 +578,10 @@ p {
   text-transform: uppercase;
   color: #a5b4fc;
   margin-bottom: 5px;
+}
+
+.result-item .answer-feedback::before {
+  content: "AI feedback";
 }
 
 /* ========================================

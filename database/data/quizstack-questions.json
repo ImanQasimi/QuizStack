@@ -19,7 +19,7 @@
             "Methods for solving problems"
           ],
           "answer": "A description of the steps to solve a specific problem, which is a finite sequence of instructions.",
-          "explanation": "The correct answer is: A description of the steps to solve a specific problem, which is a finite sequence of instructions.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: A description of the steps to solve a specific problem, which is a finite sequence of instructions.. ",
           "source": "csbench",
           "sourceRef": "csbench:14"
         },
@@ -33,7 +33,7 @@
             "Execution time equals n^2."
           ],
           "answer": "The execution time is directly proportional to n^2.",
-          "explanation": "The correct answer is: The execution time is directly proportional to n^2.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: The execution time is directly proportional to n^2.. ",
           "source": "csbench",
           "sourceRef": "csbench:24"
         },
@@ -47,7 +47,7 @@
             "An algorithm is considered stable if elements with the same key maintain their relative order."
           ],
           "answer": "An algorithm is considered stable if elements with the same key maintain their relative order.",
-          "explanation": "The correct answer is: An algorithm is considered stable if elements with the same key maintain their relative order.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: An algorithm is considered stable if elements with the same key maintain their relative order.. ",
           "source": "csbench",
           "sourceRef": "csbench:322"
         },
@@ -61,7 +61,7 @@
             "Select the smallest element each time and place it at the end of the sorted sequence."
           ],
           "answer": "Insert each record to be sorted into the already sorted subsequence.",
-          "explanation": "The correct answer is: Insert each record to be sorted into the already sorted subsequence.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Insert each record to be sorted into the already sorted subsequence.. ",
           "source": "csbench",
           "sourceRef": "csbench:325"
         },
@@ -75,7 +75,7 @@
             "Select the smallest element and place it at the end of the sorted sequence."
           ],
           "answer": "Compare and swap adjacent elements one by one.",
-          "explanation": "The correct answer is: Compare and swap adjacent elements one by one.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Compare and swap adjacent elements one by one.. ",
           "source": "csbench",
           "sourceRef": "csbench:332"
         },
@@ -89,7 +89,7 @@
             "Select the smallest element and place it at the end of the sorted sequence."
           ],
           "answer": "Divide the table to be sorted into two parts through a single pass of sorting.",
-          "explanation": "The correct answer is: Divide the table to be sorted into two parts through a single pass of sorting.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Divide the table to be sorted into two parts through a single pass of sorting.. ",
           "source": "csbench",
           "sourceRef": "csbench:336"
         },
@@ -103,7 +103,7 @@
             "Select the element with the smallest key from the elements to be sorted and swap it with the first element."
           ],
           "answer": "Select the element with the smallest key from the elements to be sorted and swap it with the first element.",
-          "explanation": "The correct answer is: Select the element with the smallest key from the elements to be sorted and swap it with the first element.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Select the element with the smallest key from the elements to be sorted and swap it with the first element.. ",
           "source": "csbench",
           "sourceRef": "csbench:339"
         },
@@ -117,7 +117,7 @@
             "O(nlogn)"
           ],
           "answer": "O(n^2)",
-          "explanation": "The correct answer is: O(n^2). (Question from CS-Bench.)",
+          "explanation": "The correct answer is: O(n^2). ",
           "source": "csbench",
           "sourceRef": "csbench:340"
         },
@@ -131,7 +131,7 @@
             "Radix Sort"
           ],
           "answer": "Radix Sort",
-          "explanation": "The correct answer is: Radix Sort. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Radix Sort. ",
           "source": "csbench",
           "sourceRef": "csbench:369"
         },
@@ -145,7 +145,7 @@
             "O(logn)"
           ],
           "answer": "O(nlogn)",
-          "explanation": "The correct answer is: O(nlogn). (Question from CS-Bench.)",
+          "explanation": "The correct answer is: O(nlogn). ",
           "source": "csbench",
           "sourceRef": "csbench:2224"
         },
@@ -153,7 +153,7 @@
           "type": "true-false",
           "text": "Algorithms possess characteristics such as finiteness, determinacy, feasibility, input, and output.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:387"
         },
@@ -161,7 +161,7 @@
           "type": "true-false",
           "text": "Designing a good algorithm typically requires consideration of correctness, readability, robustness, efficiency, and low storage requirements.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:388"
         },
@@ -169,7 +169,7 @@
           "type": "true-false",
           "text": "Sorting is the process of arranging the elements in a list in a random order.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:466"
         },
@@ -177,7 +177,7 @@
           "type": "true-false",
           "text": "The average time complexity of direct insertion sort is O(n^2).",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:468"
         },
@@ -185,7 +185,7 @@
           "type": "true-false",
           "text": "The best-case time complexity of quicksort is O(n^1.3).",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:469"
         },
@@ -193,7 +193,7 @@
           "type": "true-false",
           "text": "Simple selection sort does not necessarily select an element to place in its final position after one pass of scanning.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:2239"
         },
@@ -447,7 +447,7 @@
             "Data element and pointer to the next element"
           ],
           "answer": "Data element and pointer to the next element",
-          "explanation": "The correct answer is: Data element and pointer to the next element. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Data element and pointer to the next element. ",
           "source": "csbench",
           "sourceRef": "csbench:37"
         },
@@ -461,7 +461,7 @@
             "Traversal can only be performed starting from the head node and moving backwards."
           ],
           "answer": "Traversal can start from any node, moving forwards or backwards.",
-          "explanation": "The correct answer is: Traversal can start from any node, moving forwards or backwards.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Traversal can start from any node, moving forwards or backwards.. ",
           "source": "csbench",
           "sourceRef": "csbench:49"
         },
@@ -475,7 +475,7 @@
             "Sequential storage and linked storage"
           ],
           "answer": "Sequential storage and linked storage",
-          "explanation": "The correct answer is: Sequential storage and linked storage. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Sequential storage and linked storage. ",
           "source": "csbench",
           "sourceRef": "csbench:73"
         },
@@ -489,7 +489,7 @@
             "Initialize the stack"
           ],
           "answer": "Return the value of the top element of the stack without removing it.",
-          "explanation": "The correct answer is: Return the value of the top element of the stack without removing it.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Return the value of the top element of the stack without removing it.. ",
           "source": "csbench",
           "sourceRef": "csbench:76"
         },
@@ -503,7 +503,7 @@
             "Stack overflow will not occur, facilitating the shared storage space among multiple stacks."
           ],
           "answer": "Stack overflow will not occur, facilitating the shared storage space among multiple stacks.",
-          "explanation": "The correct answer is: Stack overflow will not occur, facilitating the shared storage space among multiple stacks.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Stack overflow will not occur, facilitating the shared storage space among multiple stacks.. ",
           "source": "csbench",
           "sourceRef": "csbench:78"
         },
@@ -517,7 +517,7 @@
             "They handle different types of data."
           ],
           "answer": "Their modes of operation are different.",
-          "explanation": "The correct answer is: Their modes of operation are different.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Their modes of operation are different.. ",
           "source": "csbench",
           "sourceRef": "csbench:79"
         },
@@ -531,7 +531,7 @@
             "Last In, First Out (LIFO)"
           ],
           "answer": "First In, First Out (FIFO)",
-          "explanation": "The correct answer is: First In, First Out (FIFO). (Question from CS-Bench.)",
+          "explanation": "The correct answer is: First In, First Out (FIFO). ",
           "source": "csbench",
           "sourceRef": "csbench:80"
         },
@@ -545,7 +545,7 @@
             "Create a new node and add it to the end of the queue."
           ],
           "answer": "Create a new node and add it to the end of the queue.",
-          "explanation": "The correct answer is: Create a new node and add it to the end of the queue.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Create a new node and add it to the end of the queue.. ",
           "source": "csbench",
           "sourceRef": "csbench:87"
         },
@@ -559,7 +559,7 @@
             "Empty the stack."
           ],
           "answer": "Remove the bottom element of the stack.",
-          "explanation": "The correct answer is: Remove the bottom element of the stack.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Remove the bottom element of the stack.. ",
           "source": "csbench",
           "sourceRef": "csbench:105"
         },
@@ -573,7 +573,7 @@
             "Breadth-First Search (BFS) Graph"
           ],
           "answer": "Breadth-First Search (BFS) Graph",
-          "explanation": "The correct answer is: Breadth-First Search (BFS) Graph. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Breadth-First Search (BFS) Graph. ",
           "source": "csbench",
           "sourceRef": "csbench:131"
         },
@@ -581,7 +581,7 @@
           "type": "true-false",
           "text": "In the ListInsert function of the sequential list, when inserting an element into the middle position of the list, it is necessary to move all elements after the insertion position.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:392"
         },
@@ -589,7 +589,7 @@
           "type": "true-false",
           "text": "In the List_TailInsert function for creating a singly linked list using the tail insertion method, the new node is inserted at the tail in the list.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:396"
         },
@@ -597,7 +597,7 @@
           "type": "true-false",
           "text": "The application of queues in page replacement algorithms is to manage memory pages.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:405"
         },
@@ -605,7 +605,7 @@
           "type": "true-false",
           "text": "The most suitable linked list for implementing a queue is a non-circular singly linked list with a front pointer and a rear pointer.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:409"
         },
@@ -613,7 +613,7 @@
           "type": "true-false",
           "text": "When performing a deletion operation on a queue with linked storage, both the head and tail pointers need to be modified.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:410"
         },
@@ -621,7 +621,7 @@
           "type": "true-false",
           "text": "The size of the storage space occupied by a sequential list is independent of the type of elements.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:2228"
         },
@@ -965,7 +965,7 @@
             "The bottom and top of the stack are at the same end."
           ],
           "answer": "Two stacks with bottoms at opposite ends and tops extending towards the middle.",
-          "explanation": "The correct answer is: Two stacks with bottoms at opposite ends and tops extending towards the middle.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Two stacks with bottoms at opposite ends and tops extending towards the middle.. ",
           "source": "csbench",
           "sourceRef": "csbench:77"
         },
@@ -979,7 +979,7 @@
             "LOC(i,j) = LOC(0,0) + (i + n + j) * L"
           ],
           "answer": "LOC(i,j) = LOC(0,0) + (i*m + j)*L",
-          "explanation": "The correct answer is: LOC(i,j) = LOC(0,0) + (i*m + j)*L. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: LOC(i,j) = LOC(0,0) + (i*m + j)*L. ",
           "source": "csbench",
           "sourceRef": "csbench:98"
         },
@@ -993,7 +993,7 @@
             "A sequence consisting solely of numbers"
           ],
           "answer": "A finite sequence of arbitrary characters",
-          "explanation": "The correct answer is: A finite sequence of arbitrary characters. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: A finite sequence of arbitrary characters. ",
           "source": "csbench",
           "sourceRef": "csbench:135"
         },
@@ -1007,7 +1007,7 @@
             "The number of numeric characters in a string"
           ],
           "answer": "Total number of characters in the string",
-          "explanation": "The correct answer is: Total number of characters in the string. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Total number of characters in the string. ",
           "source": "csbench",
           "sourceRef": "csbench:136"
         },
@@ -1021,7 +1021,7 @@
             "Both the empty string and the space string contain no characters."
           ],
           "answer": "The empty string contains no characters, while the space string contains space characters.",
-          "explanation": "The correct answer is: The empty string contains no characters, while the space string contains space characters.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: The empty string contains no characters, while the space string contains space characters.. ",
           "source": "csbench",
           "sourceRef": "csbench:137"
         },
@@ -1035,7 +1035,7 @@
             "A substring is longer than the main string."
           ],
           "answer": "A substring is a sequence of consecutive characters in a main string.",
-          "explanation": "The correct answer is: A substring is a sequence of consecutive characters in a main string.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: A substring is a sequence of consecutive characters in a main string.. ",
           "source": "csbench",
           "sourceRef": "csbench:138"
         },
@@ -1049,7 +1049,7 @@
             "Strings and linear lists are completely different."
           ],
           "answer": "A string is a special kind of linear list.",
-          "explanation": "The correct answer is: A string is a special kind of linear list.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: A string is a special kind of linear list.. ",
           "source": "csbench",
           "sourceRef": "csbench:139"
         },
@@ -1063,7 +1063,7 @@
             "Empty a string"
           ],
           "answer": "Empty a string",
-          "explanation": "The correct answer is: Empty a string. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Empty a string. ",
           "source": "csbench",
           "sourceRef": "csbench:147"
         },
@@ -1077,7 +1077,7 @@
             "Destroy a string"
           ],
           "answer": "Retrieve a specific substring from the main string.",
-          "explanation": "The correct answer is: Retrieve a specific substring from the main string.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Retrieve a specific substring from the main string.. ",
           "source": "csbench",
           "sourceRef": "csbench:149"
         },
@@ -1091,7 +1091,7 @@
             "When the pattern string mismatches, it indicates the starting position for the next match."
           ],
           "answer": "When the pattern string mismatches, it indicates the starting position for the next match.",
-          "explanation": "The correct answer is: When the pattern string mismatches, it indicates the starting position for the next match.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: When the pattern string mismatches, it indicates the starting position for the next match.. ",
           "source": "csbench",
           "sourceRef": "csbench:153"
         },
@@ -1099,7 +1099,7 @@
           "type": "true-false",
           "text": "The circular queue is stored in the array A[0...n], and the operation for enqueuing is rear=(rear+1) mod (n+1).",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:408"
         },
@@ -1107,7 +1107,7 @@
           "type": "true-false",
           "text": "The position of a character in the main string refers to the frequency of the character in the string.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:416"
         },
@@ -1115,7 +1115,7 @@
           "type": "true-false",
           "text": "The StrEmpty operation is used to check if a string is empty.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:418"
         },
@@ -1123,7 +1123,7 @@
           "type": "true-false",
           "text": "The operation of concatenation refers to finding the first occurrence of string S_1 in string S_2.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:421"
         },
@@ -1131,7 +1131,7 @@
           "type": "true-false",
           "text": "The characteristic of the KMP algorithm is that the pointer of the main string does not decrease during pattern matching.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:422"
         },
@@ -1139,7 +1139,7 @@
           "type": "true-false",
           "text": "The naive pattern matching algorithm is not suitable for string matching.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:2230"
         },
@@ -1413,7 +1413,7 @@
             "The number of leaf nodes is more than the number of nodes with degree 2 plus 1."
           ],
           "answer": "The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.",
-          "explanation": "The correct answer is: The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: The number of leaf nodes is equal to the number of nodes with degree 2 plus 1.. ",
           "source": "csbench",
           "sourceRef": "csbench:167"
         },
@@ -1427,7 +1427,7 @@
             "Create a tree with only a root node."
           ],
           "answer": "Starting from an empty tree, insert the given keys one by one.",
-          "explanation": "The correct answer is: Starting from an empty tree, insert the given keys one by one.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Starting from an empty tree, insert the given keys one by one.. ",
           "source": "csbench",
           "sourceRef": "csbench:172"
         },
@@ -1441,7 +1441,7 @@
             "Random node insertion"
           ],
           "answer": "If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.",
-          "explanation": "The correct answer is: If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: If the tree is empty, create a new node; otherwise, recursively insert into the left or right subtree.. ",
           "source": "csbench",
           "sourceRef": "csbench:173"
         },
@@ -1455,7 +1455,7 @@
             "Nodes in a Randomized Search Tree"
           ],
           "answer": "Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.",
-          "explanation": "The correct answer is: Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Continuously compare keys along the tree, moving left or right until the key is found or a leaf node is reached.. ",
           "source": "csbench",
           "sourceRef": "csbench:174"
         },
@@ -1469,7 +1469,7 @@
             "Replace the node with the leaf of its subtree."
           ],
           "answer": "Replace the node with its subtree.",
-          "explanation": "The correct answer is: Replace the node with its subtree.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Replace the node with its subtree.. ",
           "source": "csbench",
           "sourceRef": "csbench:175"
         },
@@ -1483,7 +1483,7 @@
             "Keep the leaf node as an empty node."
           ],
           "answer": "Directly delete the leaf node",
-          "explanation": "The correct answer is: Directly delete the leaf node. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Directly delete the leaf node. ",
           "source": "csbench",
           "sourceRef": "csbench:177"
         },
@@ -1497,7 +1497,7 @@
             "Depth of a tree"
           ],
           "answer": "Depth of a tree",
-          "explanation": "The correct answer is: Depth of a tree. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Depth of a tree. ",
           "source": "csbench",
           "sourceRef": "csbench:180"
         },
@@ -1511,7 +1511,7 @@
             "8"
           ],
           "answer": "9",
-          "explanation": "The correct answer is: 9. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: 9. ",
           "source": "csbench",
           "sourceRef": "csbench:183"
         },
@@ -1525,7 +1525,7 @@
             "Every layer is full."
           ],
           "answer": "All leaf nodes are located on the last two levels.",
-          "explanation": "The correct answer is: All leaf nodes are located on the last two levels.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: All leaf nodes are located on the last two levels.. ",
           "source": "csbench",
           "sourceRef": "csbench:2204"
         },
@@ -1539,7 +1539,7 @@
             "Pre-order, In-order, Post-order"
           ],
           "answer": "Pre-order, In-order, Post-order",
-          "explanation": "The correct answer is: Pre-order, In-order, Post-order. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Pre-order, In-order, Post-order. ",
           "source": "csbench",
           "sourceRef": "csbench:2205"
         },
@@ -1547,7 +1547,7 @@
           "type": "true-false",
           "text": "The number of nodes in a tree is equal to the sum of the degrees of all nodes minus 1.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:424"
         },
@@ -1555,7 +1555,7 @@
           "type": "true-false",
           "text": "The time complexity and space complexity of binary tree traversal are O(n) and O(n)",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:426"
         },
@@ -1563,7 +1563,7 @@
           "type": "true-false",
           "text": "A threaded binary tree with n nodes contains n + 1 threads.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:428"
         },
@@ -1571,7 +1571,7 @@
           "type": "true-false",
           "text": "In a complete binary tree, if a node does not have a left child, then it must be a leaf node.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:429"
         },
@@ -1579,7 +1579,7 @@
           "type": "true-false",
           "text": "During an inorder traversal, the condition for n to come before m is that n is a descendant of m.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:432"
         },
@@ -1587,7 +1587,7 @@
           "type": "true-false",
           "text": "Traversal of a pre-order threaded tree still requires the support of a stack.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:435"
         },
@@ -1811,7 +1811,7 @@
             "Belong to the same collision domain and also belong to the same broadcast domain."
           ],
           "answer": "Belong to the same collision domain and also belong to the same broadcast domain.",
-          "explanation": "The correct answer is: Belong to the same collision domain and also belong to the same broadcast domain.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Belong to the same collision domain and also belong to the same broadcast domain.. ",
           "source": "csbench",
           "sourceRef": "csbench:1162"
         },
@@ -1825,7 +1825,7 @@
             "Broadcast out from all ports except the input port."
           ],
           "answer": "Broadcast out from all ports except the input port.",
-          "explanation": "The correct answer is: Broadcast out from all ports except the input port.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Broadcast out from all ports except the input port.. ",
           "source": "csbench",
           "sourceRef": "csbench:1178"
         },
@@ -1839,7 +1839,7 @@
             "frame"
           ],
           "answer": "frame",
-          "explanation": "The correct answer is: frame. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: frame. ",
           "source": "csbench",
           "sourceRef": "csbench:1188"
         },
@@ -1853,7 +1853,7 @@
             "46"
           ],
           "answer": "64",
-          "explanation": "The correct answer is: 64. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: 64. ",
           "source": "csbench",
           "sourceRef": "csbench:1191"
         },
@@ -1867,7 +1867,7 @@
             "Manufacturer's Mark"
           ],
           "answer": "Manufacturer's Mark",
-          "explanation": "The correct answer is: Manufacturer's Mark. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Manufacturer's Mark. ",
           "source": "csbench",
           "sourceRef": "csbench:1195"
         },
@@ -1881,7 +1881,7 @@
             "Checksum"
           ],
           "answer": "CRC Checksum",
-          "explanation": "The correct answer is: CRC Checksum. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: CRC Checksum. ",
           "source": "csbench",
           "sourceRef": "csbench:1198"
         },
@@ -1895,7 +1895,7 @@
             "Go-Back-N ARQ"
           ],
           "answer": "Stop-and-Wait",
-          "explanation": "The correct answer is: Stop-and-Wait. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Stop-and-Wait. ",
           "source": "csbench",
           "sourceRef": "csbench:1230"
         },
@@ -1909,7 +1909,7 @@
             "TDM"
           ],
           "answer": "TDM",
-          "explanation": "The correct answer is: TDM. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: TDM. ",
           "source": "csbench",
           "sourceRef": "csbench:1238"
         },
@@ -1923,7 +1923,7 @@
             "Random Confirmation"
           ],
           "answer": "Cumulative confirmed",
-          "explanation": "The correct answer is: Cumulative confirmed. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Cumulative confirmed. ",
           "source": "csbench",
           "sourceRef": "csbench:2315"
         },
@@ -1937,7 +1937,7 @@
             "32-bit"
           ],
           "answer": "48-bit",
-          "explanation": "The correct answer is: 48-bit. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: 48-bit. ",
           "source": "csbench",
           "sourceRef": "csbench:2316"
         },
@@ -1945,7 +1945,7 @@
           "type": "true-false",
           "text": "The characteristic of a hub is that it has the ability to direct signal transmission.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1462"
         },
@@ -1953,7 +1953,7 @@
           "type": "true-false",
           "text": "CSMA/CD is primarily used in Wide Area Network (WAN).",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1475"
         },
@@ -1961,7 +1961,7 @@
           "type": "true-false",
           "text": "A switch is a device that cannot segment collision domains.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1491"
         },
@@ -1969,7 +1969,7 @@
           "type": "true-false",
           "text": "A set of workstations connected by a switch forms a broadcast domain, but not a collision domain.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:1492"
         },
@@ -1977,7 +1977,7 @@
           "type": "true-false",
           "text": "In a local area network using Ethernet switches, multiple ports of the switch can transmit in parallel.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:1500"
         },
@@ -1985,7 +1985,7 @@
           "type": "true-false",
           "text": "Frame CRC checking is used to detect errors in a frame.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:2344"
         },
@@ -2189,7 +2189,7 @@
             "96-bit"
           ],
           "answer": "128-bit",
-          "explanation": "The correct answer is: 128-bit. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: 128-bit. ",
           "source": "csbench",
           "sourceRef": "csbench:1274"
         },
@@ -2203,7 +2203,7 @@
             "Improve network performance"
           ],
           "answer": "Mitigate the consumption of IP addresses",
-          "explanation": "The correct answer is: Mitigate the consumption of IP addresses. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Mitigate the consumption of IP addresses. ",
           "source": "csbench",
           "sourceRef": "csbench:1275"
         },
@@ -2217,7 +2217,7 @@
             "Translate domain names into IP addresses"
           ],
           "answer": "Translate IP address to MAC address",
-          "explanation": "The correct answer is: Translate IP address to MAC address. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Translate IP address to MAC address. ",
           "source": "csbench",
           "sourceRef": "csbench:1276"
         },
@@ -2231,7 +2231,7 @@
             "latency"
           ],
           "answer": "Hop count",
-          "explanation": "The correct answer is: Hop count. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Hop count. ",
           "source": "csbench",
           "sourceRef": "csbench:1280"
         },
@@ -2245,7 +2245,7 @@
             "The OSPF protocol cannot dynamically change routes based on network communication conditions."
           ],
           "answer": "The OSPF protocol calculates the optimal route based on the link-state method.",
-          "explanation": "The correct answer is: The OSPF protocol calculates the optimal route based on the link-state method.. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: The OSPF protocol calculates the optimal route based on the link-state method.. ",
           "source": "csbench",
           "sourceRef": "csbench:1342"
         },
@@ -2259,7 +2259,7 @@
             "Connection-oriented reliable transmission"
           ],
           "answer": "Connection-oriented reliable transmission",
-          "explanation": "The correct answer is: Connection-oriented reliable transmission. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Connection-oriented reliable transmission. ",
           "source": "csbench",
           "sourceRef": "csbench:1351"
         },
@@ -2273,7 +2273,7 @@
             "HTTP:80"
           ],
           "answer": "FTP:24",
-          "explanation": "The correct answer is: FTP:24. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: FTP:24. ",
           "source": "csbench",
           "sourceRef": "csbench:1375"
         },
@@ -2287,7 +2287,7 @@
             "ACK and RST"
           ],
           "answer": "SYN and ACK",
-          "explanation": "The correct answer is: SYN and ACK. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: SYN and ACK. ",
           "source": "csbench",
           "sourceRef": "csbench:1391"
         },
@@ -2301,7 +2301,7 @@
             "IP address to MAC address"
           ],
           "answer": "Domain Name to IP Address",
-          "explanation": "The correct answer is: Domain Name to IP Address. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: Domain Name to IP Address. ",
           "source": "csbench",
           "sourceRef": "csbench:1409"
         },
@@ -2315,7 +2315,7 @@
             "21"
           ],
           "answer": "67",
-          "explanation": "The correct answer is: 67. (Question from CS-Bench.)",
+          "explanation": "The correct answer is: 67. ",
           "source": "csbench",
           "sourceRef": "csbench:1415"
         },
@@ -2323,7 +2323,7 @@
           "type": "true-false",
           "text": "An IPv4 address has 32 bits.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:1512"
         },
@@ -2331,7 +2331,7 @@
           "type": "true-false",
           "text": "The establishment phase of a TCP connection is completed through a two-way handshake.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1536"
         },
@@ -2339,7 +2339,7 @@
           "type": "true-false",
           "text": "One of the characteristics of the UDP protocol is that it provides reliable transmission.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1537"
         },
@@ -2347,7 +2347,7 @@
           "type": "true-false",
           "text": "The function of the DHCP protocol is to perform routing selection.",
           "answer": "False",
-          "explanation": "This statement is false. (Question from CS-Bench.)",
+          "explanation": "This statement is false. ",
           "source": "csbench",
           "sourceRef": "csbench:1543"
         },
@@ -2355,7 +2355,7 @@
           "type": "true-false",
           "text": "The transport layer protocol used by the DNS protocol is UDP.",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:1545"
         },
@@ -2363,7 +2363,7 @@
           "type": "true-false",
           "text": "The DHCP protocol is primarily used to assign IP addresses to users within a local area network (LAN).",
           "answer": "True",
-          "explanation": "This statement is true. (Question from CS-Bench.)",
+          "explanation": "This statement is true. ",
           "source": "csbench",
           "sourceRef": "csbench:1547"
         },
