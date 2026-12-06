@@ -25,7 +25,7 @@ CREATE TABLE quizzes (
 
 -- One row per question. Types match the frontend exactly.
 --   answer = the correct option's text (multiple-choice / true-false)
---          = the model answer (short-answer, sent to the AI)
+--          = the teacher's reference answer from the dataset (short-answer, sent to the AI)
 CREATE TABLE questions (
   id          INT AUTO_INCREMENT PRIMARY KEY,
   quiz_id     INT NOT NULL,
@@ -34,8 +34,9 @@ CREATE TABLE questions (
   text        TEXT NOT NULL,
   answer      TEXT NOT NULL,
   explanation TEXT NOT NULL,
-  source      VARCHAR(50)  NOT NULL,   -- 'codeprep' or 'cysecqa'
-  source_ref  VARCHAR(120) NULL,       -- id/row in the original dataset
+  source      VARCHAR(50)  NOT NULL,   -- 'saf', 'mohler' or 'csbench' (published datasets)
+  source_ref  VARCHAR(120) NULL,       -- question id in the original dataset, e.g. 'saf:6.3', 'csbench:1274'
+  avg_student_score DECIMAL(4,3) NULL, -- average score real students got (0-1), short answers only
   FOREIGN KEY (quiz_id) REFERENCES quizzes(id) ON DELETE CASCADE,
   UNIQUE KEY uq_quiz_position (quiz_id, position)
 );
@@ -50,14 +51,17 @@ CREATE TABLE question_options (
   UNIQUE KEY uq_question_position (question_id, position)
 );
 
--- Labelled evaluation set: fake student answers to short-answer questions,
--- with the verdict YOU decided (the "answer key" for the AI's homework)
+-- Labelled evaluation set: REAL student answers from the SAF and Mohler datasets,
+-- with the mark the course teachers gave them (the "answer key" we compare the AI against).
+--   expected_label: correct = full marks, partial = part marks, incorrect = little or no marks
 CREATE TABLE evaluation_responses (
-  id             INT AUTO_INCREMENT PRIMARY KEY,
-  question_id    INT NOT NULL,
-  student_answer TEXT NOT NULL,
-  expected_label ENUM('correct', 'incorrect') NOT NULL,
-  notes          VARCHAR(255) NULL,
+  id               INT AUTO_INCREMENT PRIMARY KEY,
+  question_id      INT NOT NULL,
+  student_answer   TEXT NOT NULL,
+  expected_label   ENUM('correct', 'partial', 'incorrect') NOT NULL,
+  human_score      DECIMAL(5,3) NULL,    -- original teacher score (SAF: 0-1, Mohler: 0-5)
+  teacher_feedback TEXT NULL,            -- teacher's written comment (SAF only)
+  source_ref       VARCHAR(120) NULL,    -- answer id in the original dataset
   FOREIGN KEY (question_id) REFERENCES questions(id) ON DELETE CASCADE
 );
 

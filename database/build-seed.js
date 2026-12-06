@@ -1,43 +1,17 @@
-// Builds database/seed.sql from the two datasets.
+// Builds database/seed.sql from the prepared question set.
 //
-//   node database/build-seed.js
+//   node database/prepare-dataset.js   (step 1: datasets -> data/quizstack-questions.json)
+//   node database/build-seed.js        (step 2: JSON -> seed.sql)
 //
-// Reads:
-//   database/data/codeprep-questions.json   (included)
-//   database/data/cybermetric.json          (included)
-// Writes:
-//   database/seed.sql
+// Then load the database with schema.sql and seed.sql.
 
 const fs = require("node:fs");
 const path = require("node:path");
 
-const DATA = path.join(__dirname, "data");
-const OUT = path.join(__dirname, "seed.sql");
+const INPUT = path.join(__dirname, "data", "quizstack-questions.json");
+const OUTPUT = path.join(__dirname, "seed.sql");
 
-const QUIZZES = [
-    {
-        id: 1, title: "Frontend Development", subject: "Web Development", difficulty: "medium",
-        description: "JavaScript, TypeScript, React, CSS and the web platform.",
-        technologies: ["javascript", "typescript", "react", "web-platform", "css"],
-        cysec: { count: 4, keywords: ["browser", "website", "url", "link", "https", "download", "pop-up", "popup", "extension"] },
-    },
-    {
-        id: 2, title: "Backend, APIs & Databases", subject: "Client-Server", difficulty: "medium",
-        description: "Node.js, HTTP, SQL databases and system design.",
-        technologies: ["nodejs", "http-apis", "databases-sql", "system-design"],
-        cysec: { count: 5, keywords: ["data", "password", "backup", "encrypt", "database", "account", "server", "cloud"] },
-    },
-    {
-        id: 3, title: "AI, Python & Cybersecurity", subject: "AI & Security", difficulty: "hard",
-        description: "AI engineering, Python and everyday security awareness.",
-        technologies: ["ai-engineering", "python"],
-        cysec: { count: 20, keywords: [] }, // any remaining questions
-    },
-];
-
-const TYPE_MAP = { MCQ_SINGLE: "multiple-choice", TRUE_FALSE: "true-false", SHORT_ANSWER: "short-answer" };
-
-// ---------- SQL helpers ----------
+// Turn a JavaScript value into a safe SQL literal ('text' with quotes escaped)
 const sql = (value) => {
     if (value === null || value === undefined) return "NULL";
     if (typeof value === "number") return String(value);
@@ -48,60 +22,23 @@ const sql = (value) => {
         .replace(/\n/g, "\\n") + "'";
 };
 
-// ---------- Load CodePrep ----------
-const codeprep = JSON.parse(fs.readFileSync(path.join(DATA, "codeprep-questions.json"), "utf8")).questions;
-
-function fromCodePrep(q) {
-    const type = TYPE_MAP[q.type];
-    if (type === "multiple-choice") {
-        const options = q.answer.options.map((o) => o.text);
-        const correct = q.answer.options.find((o) => o.id === q.answer.correctOptionId);
-        return { type, text: q.prompt, options, answer: correct.text, explanation: q.explanation, source: "codeprep", ref: q.id };
-    }
-    if (type === "true-false") {
-        return { type, text: q.prompt, options: ["True", "False"], answer: q.answer.value ? "True" : "False", explanation: q.explanation, source: "codeprep", ref: q.id };
-    }
-    return { type, text: q.prompt, options: [], answer: q.answer.sampleAnswer, explanation: q.explanation, source: "codeprep", ref: q.id };
+// Check one question so mistakes in the JSON are caught before they reach the database
+function check(q, where) {
+    if (!q.text || !q.answer || !q.explanation) throw new Error(`${where}: missing text, answer or explanation`);
+    if (q.type === "multiple-choice" && !q.options.includes(q.answer)) throw new Error(`${where}: answer is not one of the options`);
+    if (q.type === "true-false" && !["True", "False"].includes(q.answer)) throw new Error(`${where}: answer must be True or False`);
+    if (!["multiple-choice", "true-false", "short-answer"].includes(q.type)) throw new Error(`${where}: unknown type ${q.type}`);
 }
 
-// ---------- Load CyberMetric (cybersecurity questions) ----------
-// CyberMetric rows look like { question, answers: { A, B, C, D }, solution: "A" }
-const cysec = JSON.parse(fs.readFileSync(path.join(DATA, "cybermetric.json"), "utf8")).questions
-    .map((q, i) => ({ row: i, Question: q.question, ...q.answers, Answer: q.solution }));
+const data = JSON.parse(fs.readFileSync(INPUT, "utf8"));
 
-// Skip questions that are maths, law or trivia rather than security awareness
-const SKIP = ["modulo", "amendment", "formula", "inference engine", "all of the provided", "information assurance",
-    "biometric", "constitution", "court", "statute", "calculate", "number of connections", "osi", "layer", "rfc", "release management"];
-
-const usedCysec = new Set();
-function pickCysec(count, keywords) {
-    const picked = [];
-    for (const row of cysec) {
-        if (picked.length >= count) break;
-        if (usedCysec.has(row.row)) continue;
-        const text = String(row.Question).toLowerCase();
-        const allText = [row.Question, row.A, row.B, row.C, row.D].join(" ").toLowerCase();
-        if (SKIP.some((k) => allText.includes(k))) continue;
-        if (keywords.length && !keywords.some((k) => text.includes(k))) continue;
-        usedCysec.add(row.row);
-        picked.push(row);
-    }
-    return picked.map((row) => {
-        const letters = ["A", "B", "C", "D"];
-        const options = letters.map((l) => String(row[l]));
-        const answer = row[String(row.Answer).trim().toUpperCase()];
-        return {
-            type: "multiple-choice", text: row.Question, options, answer: String(answer),
-            explanation: `The correct answer is: ${answer}.`, source: "cybermetric", ref: `row-${row.row}`,
-        };
-    });
-}
-
-// ---------- Build SQL ----------
 const lines = [
     "-- Generated by database/build-seed.js - do not edit by hand.",
-    "-- Questions from CodePrep (https://codeprep.dev), CC-BY-4.0.",
-    "-- Cybersecurity questions from CyberMetric (https://github.com/cybermetric/CyberMetric), Tihanyi et al., IEEE CSR 2024.",
+    "-- All questions come from three published datasets:",
+    "--   SAF (short answers + labelled student answers): Filighera et al., ACL 2022, https://github.com/SebOchs/SAF (MIT license)",
+    "--   Mohler (short answers + labelled student answers): Mohler, Bunescu & Mihalcea, ACL-HLT 2011 (cited, academic use)",
+    "--   CS-Bench (multiple choice + true/false): Song et al., ICLR 2025, https://github.com/csbench/csbench (CC BY-NC 4.0;",
+    "--     changes: selected 96 questions, cleaned blank markers, shuffled options)",
     "USE quizstack;",
     "SET FOREIGN_KEY_CHECKS = 0;",
     "TRUNCATE evaluation_results; TRUNCATE evaluation_responses;",
@@ -111,30 +48,39 @@ const lines = [
 ];
 
 let questionId = 0;
+let testCount = 0;
 const summary = [];
 
-for (const quiz of QUIZZES) {
-    const questions = [
-        ...codeprep.filter((q) => quiz.technologies.includes(q.technology) && TYPE_MAP[q.type]).map(fromCodePrep),
-        ...pickCysec(quiz.cysec.count, quiz.cysec.keywords),
-    ];
+data.quizzes.forEach((quiz, quizIndex) => {
+    const quizId = quizIndex + 1;
+    lines.push(`-- ===== Quiz ${quizId}: ${quiz.title} =====`);
+    lines.push(`INSERT INTO quizzes (id, title, subject, difficulty, description) VALUES (${[quizId, quiz.title, quiz.subject, quiz.difficulty, quiz.description].map(sql).join(", ")});`);
 
-    lines.push(`-- ===== Quiz ${quiz.id}: ${quiz.title} =====`);
-    lines.push(`INSERT INTO quizzes (id, title, subject, difficulty, description) VALUES (${[quiz.id, quiz.title, quiz.subject, quiz.difficulty, quiz.description].map(sql).join(", ")});`);
-
-    questions.forEach((q, index) => {
+    quiz.questions.forEach((q, index) => {
+        const where = `${quiz.slug} question ${index + 1}`;
+        check(q, where);
         questionId++;
-        lines.push(`INSERT INTO questions (id, quiz_id, position, type, text, answer, explanation, source, source_ref) VALUES (${[questionId, quiz.id, index + 1, q.type, q.text, q.answer, q.explanation, q.source, q.ref].map(sql).join(", ")});`);
-        q.options.forEach((option, i) => {
+        const ref = q.sourceRef ?? `quizstack:${quiz.slug}-${index + 1}`;
+
+        lines.push(`INSERT INTO questions (id, quiz_id, position, type, text, answer, explanation, source, source_ref, avg_student_score) VALUES (${[questionId, quizId, index + 1, q.type, q.text, q.answer, q.explanation, q.source, ref, q.avgScore ?? null].map(sql).join(", ")});`);
+
+        const options = q.type === "multiple-choice" ? q.options : q.type === "true-false" ? ["True", "False"] : [];
+        options.forEach((option, i) => {
             lines.push(`INSERT INTO question_options (question_id, position, option_text) VALUES (${questionId}, ${i + 1}, ${sql(option)});`);
         });
+
+        // The labelled real student answers used to evaluate the AI
+        for (const t of q.tests ?? []) {
+            testCount++;
+            lines.push(`INSERT INTO evaluation_responses (question_id, student_answer, expected_label, human_score, teacher_feedback, source_ref) VALUES (${[questionId, t.studentAnswer, t.label, t.humanScore, t.teacherFeedback, t.sourceRef].map(sql).join(", ")});`);
+        }
     });
     lines.push("");
 
-    const count = (t) => questions.filter((q) => q.type === t).length;
-    summary.push(`Quiz ${quiz.id} "${quiz.title}": ${questions.length} questions (MC ${count("multiple-choice")}, TF ${count("true-false")}, SA ${count("short-answer")})`);
-}
+    const count = (type) => quiz.questions.filter((q) => q.type === type).length;
+    summary.push(`Quiz ${quizId} "${quiz.title}" (${quiz.difficulty}): MC ${count("multiple-choice")}, TF ${count("true-false")}, SA ${count("short-answer")}`);
+});
 
-fs.writeFileSync(OUT, lines.join("\n") + "\n");
+fs.writeFileSync(OUTPUT, lines.join("\n") + "\n");
 console.log(summary.join("\n"));
-console.log(`Wrote ${OUT}`);
+console.log(`Total: ${questionId} questions, ${testCount} labelled test answers. Wrote ${OUTPUT}`);
