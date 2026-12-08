@@ -2,6 +2,8 @@
 
 QuizStack is a quiz web app covering algorithms, data structures, and networking. It stores quiz questions in MySQL and uses AI to evaluate short answers and provide feedback.
 
+**Live app:** https://quizstack4020.duckdns.org/
+
 ## Run the app
 
 ### 1. Set up the environment
@@ -54,3 +56,14 @@ Leave this terminal running. The backend uses the `.env` file in the project roo
 ### 5. Open the frontend
 
 In VS Code, open `frontend/index.html` and choose **Open with Live Server**. Keep the backend running so the page can load quizzes and submit answers.
+
+## Dataset credits
+
+All quiz questions come from these published datasets:
+
+- **SAF (Short Answer Feedback)**, Filighera, A., Parihar, S., Steuer, T., Meuser, T., & Ochs, S. (2022). *Your Answer is Incorrect… Would you like to know why? Introducing a Bilingual Short Answer Feedback Dataset.* ACL 2022. MIT License. https://github.com/SebOchs/SAF
+- **Mohler dataset**, Mohler, M., Bunescu, R., & Mihalcea, R. (2011). *Learning to Grade Short Answer Questions using Semantic Similarity Measures and Dependency Graph Alignments.* ACL-HLT 2011. Used for academic purposes with citation.
+- **CS-Bench**, Song, X., et al. (2025). *CS-Bench: A Comprehensive Benchmark for Large Language Models towards Computer Science Mastery.* ICLR 2025. Licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). https://github.com/csbench/csbench
+  - Changes made: selected 96 multiple-choice and true/false questions matching our topics, removed questions with errors or ambiguous options, removed blank markers, and shuffled the answer options.
+
+This project is for non-commercial educational use (ITEC 4020).
